@@ -2,7 +2,7 @@
 
 - Integrante 1 - Codigo 1 - correo 1
 
-- Integrante 2 - Codigo 2 - correo 2
+- Daniel Gómez Rey - 202122586 - d.gomezr2@uniandes.edu.co
 
 - Integrante 3 - Codigo 3 - correo 3
 
