@@ -6,12 +6,23 @@
 
 # **2. Interview Structures**
 ## Clothes in Bogotá
-### - Why would you prefer an app instead of a local clothing store?
-### - Do you know any second hand clothing app in Colombia?
-### - What do you do with the clothes you don´t use anymore? ¿Would you be open to sell those clothes?
-### - How often do you renew your wardrobe?
+
 ### - Do you buy second hand clothing? If not, Why?
+Purpose: To understand if there a relation between the main idea and a potential client´s context
+
+### - Why would you prefer an app instead of a local clothing store?
+Purpose: To know the subject's preferences as a clothing and fashion consumer
+
+### - Do you know any second hand clothing app in Colombia?
+Purpose: Getting to know if there are built solutions to the problem makes us think outside the box to make a differential factor on our app
+
+### - What do you do with the clothes you don´t use anymore? ¿Would you be open to sell those clothes?
+Purpose: Second hand clothing is the main input of the business, so knwing if people is willing to sell their clothes is fundamental
+
+### - How often do you renew your wardrobe?
+Purpose: This helps to know how often there are spikes in second hand clothing disposal
 ### - What problem or improvement could you add to the idea?
+Purpose: A potential client can give outside insights to have in mind about the app and business
 
 ## Food Waste in Bogotá
 ### - Can you tell me a bit about your relation to food? Are you mostly a consumer? Are you Mostly a producer?
