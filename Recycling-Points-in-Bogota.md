@@ -1,4 +1,4 @@
-# Recycling points in Bogota - Interview structure
+# Interview structure
 **1. Introduction** (Purpose: Understand the interviewee’s background and initial stance on recycling.)
 - Can you tell me a bit about yourself? (Age, profession, daily routine, etc.)
 - How do you usually handle recycling?
