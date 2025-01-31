@@ -61,5 +61,8 @@ We came up with this idea after recalling someone who was working on a machine t
 The second solution we came up with addressed the issue of second-hand clothing. We thought it would be beneficial to develop an application that connects NGOs with people who want to donate their second-hand clothes.  
 This would be achieved through targeted advertising using Google Ads for NGOs, helping users discover which organizations they can donate their clothing to.
 
+![image](https://github.com/user-attachments/assets/64f01ee4-6448-411a-aedd-52d3a57a4128)
+
+
 
 
