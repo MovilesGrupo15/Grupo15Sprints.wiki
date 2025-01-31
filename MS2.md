@@ -63,6 +63,15 @@ We arrived at this idea after realizing the existence of Google Ads, which allow
 
 ![image](https://github.com/user-attachments/assets/64f01ee4-6448-411a-aedd-52d3a57a4128)
 
+Another idea we came up with was the development of an application to give visibility to businesses that repair clothing and connect them with people who need and want to fix their garments.  
+We arrived at this idea when we realized that repairing clothes seems to be a thing of the past. Nowadays, when clothing gets damaged and there isn’t a family member or acquaintance who can fix it, people tend to replace it instead. This made us realize that tailoring businesses often rely on word of mouth, and unless someone happens to walk by one on the street, they wouldn’t know these businesses exist.
+
+![image](https://github.com/user-attachments/assets/2230ed4b-e425-4ec6-917d-a1869ecad11b)
+
+Finally, our professor gave us an idea involving designated recycling points, where our role would be to create a map showing where to recycle different types of waste. Each recycling point would have a reward system in place.  
+The key feature of the application would be the ability to use a phone’s camera to scan waste, identify its type, and suggest the nearest appropriate recycling point. Additionally, at each recycling location, there should be a system for scanning and claiming rewards.
+
+![image](https://github.com/user-attachments/assets/4dda6f23-f74a-43be-8777-3c95917f09f3)
 
 
 
