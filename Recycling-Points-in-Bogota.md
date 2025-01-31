@@ -28,8 +28,9 @@
 - Is there anything else you’d like to share about your recycling experience or thoughts on this app?
 - Thank you for your time! Would you be interested in testing the app or providing feedback in the future?
 
-# Interview audio recording (in spanish)
-Link: [Audio](https://drive.google.com/file/d/1Hf2B6YNPmfsI-f35BHZ5smrbXwPmycXj/view?usp=sharing)
+# Interview evidence
+- [Audio recording in spanish](https://drive.google.com/file/d/1Hf2B6YNPmfsI-f35BHZ5smrbXwPmycXj/view?usp=sharing)
+- [Transcript](Recycling-Transcript)
 
 # Complete situations
 1.
