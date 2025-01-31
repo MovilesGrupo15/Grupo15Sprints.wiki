@@ -1,7 +1,7 @@
 # **1. List of the problems addressed by the group** 
 ## - Food waste in Bogotá
 ## - Clothes in Bogotá
-## - [Recycling points in Bogotá](Recycling-Points-in-Bogota)
+## - [Recycling points in Bogotá](recycling_interview)
 ## - Uniandes interactive map
 
 # **2. Interview Structures**
@@ -48,5 +48,15 @@ Purpose: To explore the interviewee's perspective on digital solutions.
 
 ### - What features or functionalities would you expect or want in such an app?
 Purpose: To identify user expectations for a potential App Solution.
+
+
+
+## Brain Storming Description:
+
+The first solution for the recycling problem was to use blockchain or WEB3 to decentralize the solution for an issue that inherently requires decentralization. The idea is to implement a reward system for every kilogram of properly sorted recyclable waste. This way, the community becomes more actively involved, and waste collection becomes more efficient.  
+We came up with this idea after recalling someone who was working on a machine that could receive sorted waste and process it to facilitate reuse. For example, it would turn organic waste into compost and compact plastic for easier recycling.
+
+![image](https://github.com/user-attachments/assets/4d93380f-0fe7-4fdf-b824-5d5a181225b0)
+
 
 
