@@ -1,0 +1,33 @@
+- Daniel: Hola Laura, gracias por tomarte el tiempo de hablar conmigo. Te voy a entrevistar sobre una aplicación que estamos pensando sobre puntos de reciclaje en Bogotá. Para empezar, ¿podrías contarme un poco sobre ti?
+- Laura: Sí, claro. Bueno, tengo 29 años, trabajo como diseñadora gráfica y vivo en Bogotá. Me interesa mucho la sostenibilidad, pero honestamente no reciclo tanto como me gustaría. Entonces sí, estoy emocionada de estar aquí.
+- Daniel: Gracias, gracias. Esto está muy interesante, pero ¿usualmente cómo manejas tu reciclaje?
+- Laura: Yo intento reciclar en mi casa, separo usualmente los plásticos, papel y el vidrio, pero cuando toca separar como electrónicos y baterías, tetrapak, ese tipo de cosas, me cuesta más saber a dónde llevarlos.
+- Daniel: Ok, ¿tú crees, tú piensas que reciclar es importante?
+- Laura: Sí, claro, pero me parece que es bastante frustrante porque a veces es difícil encontrar en lugares públicos como lugares para reciclar correctamente.
+- Daniel: Ok, ¿tú reciclas regularmente?
+- Laura: Intento, sí, pero a veces me da pereza. Especialmente cuando no sé dónde poner cosas específicas como lo que me refería, como las pilas y las cosas que dije antes.
+- Daniel: Ok. Por ejemplo, ¿qué tipo de objetos usualmente reciclas?
+- Laura: Yo digo que principalmente envases de plástico, botellas de plástico, papel, latas también a veces. Y pues intento no reciclar de trapac o baterías o cosas así. Porque no sé, o sea, no sé dónde llevarlos o cómo disponerlos correctamente.
+- Daniel: Ok. O sea, ¿ya te ha pasado que te ha costado trabajo encontrar un lugar para reciclar objetos específicos?
+- Laura: Sí, por ejemplo, el mes pasado tenía un computador viejo y pues los cables y el cargador del computador, y no supe dónde llevarlos. Y pues busqué en internet, pero pues no me salió nada contundente, solo puros blog posts con información que pues ya no era válida.
+OK.
+- Daniel: Si existiera una aplicación que te mostrara todos los puntos de reciclaje cerca de ti para diferentes tipos de residuos, ¿la usarías?
+- Laura: Sí, me parece que sería una muy buena idea. Me haría la vida mucho más fácil, la verdad.
+- Daniel: OK. Y, por ejemplo, ¿qué características o features tú esperarías de una aplicación como esta?
+- Laura: Pues principalmente yo pienso que debería tener un mapa con locations que me muestre lugares donde pueda, donde reciban tipos de residuos que estén cerca de mí y también de pronto que digan qué tipo de materiales o residuos reciben en cada lugar. Y sí, de pronto también como reviews, reseñas de la gente, pues confirmando que los lugares todavía existen y que la información es válida.
+- Daniel: ¿Te parecería importante para la aplicación que muestre detalles como las horas de operación?
+- Laura: Sí, la verdad no lo había pensado pero me parece importante. Una vez, por ejemplo, yo encontré un lugar donde se suponía que recibían residuos electrodomésticos. Fue cuando estaba buscando dónde depositar el computador y llegué al lugar y estaba cerrado, pero Google Maps decía que estaba abierto. Entonces, eso fue bastante
+- Daniel: ¿Frustrante?
+- Laura: Sí, frustrante, frustrante.
+- Daniel: Esa era la palabra. ¿Qué te motivaría a reciclar más?
+- Laura: Yo pienso que si hubiera alguna forma de hacer el proceso más conveniente, eso ayudaría y haría que yo sienta y la gente sienta que el esfuerzo que le están metiendo sí hace una diferencia.
+- Daniel: Ok. O sea, ¿tú sientes que, por ejemplo, un sistema de recompensas, como por ejemplo, ganar puntos por reciclar, te motivaría?
+- Laura: Sí, sí, la verdad me parece una muy buena idea. De pronto, como implementar algo de descuentos en tiendas o incentivos de ese tipo.
+- Daniel: ¿Tienes alguna duda o preocupación con esta idea de aplicación?
+- Laura: Lo único que se me ocurre en este momento es que de pronto sea una de esas cosas que uno descarga y se le olvida que tiene. implementara que tuviera como notificaciones de recordatorios o tips. Eso podría ayudar a que eso no pasara. No se le olvide a uno que tiene el app.
+- Daniel: Ok, super. Pues mira, esto ha sido de verdad de gran ayuda. ¿Hay algo más que te interesa compartir o sugerencia?
+- Laura: No, pues que mucha suerte. Ojalá se vuelva una realidad el app para que reciclar sea más fácil para todos.
+- Daniel: Gracias, muchas gracias. Sí, ojalá. Esa es la idea. Muchísimas gracias. Y por último, te pregunto si estarías interesada en probar la aplicación en un futuro.
+- Laura: Sí, claro.
+- Daniel: Me avisan.
+- Laura: Claro. Muchas gracias. Vale.
