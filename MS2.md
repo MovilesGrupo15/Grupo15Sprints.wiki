@@ -1,7 +1,7 @@
 # **1. List of the problems addressed by the group** 
 ## - Food waste in Bogotá
 ## - Clothes in Bogotá
-## - [Recycling points in Bogotá](recycling_interview)
+## - [Recycling points in Bogotá](Recycling-Points-in-Bogota)
 ## - Uniandes interactive map
 
 # **2. Interview Structures**
