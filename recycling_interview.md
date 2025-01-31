@@ -28,5 +28,27 @@
 - Is there anything else you’d like to share about your recycling experience or thoughts on this app?
 - Thank you for your time! Would you be interested in testing the app or providing feedback in the future?
 
+# Interview audio recording (in spanish)
+Link: 
 
+# Complete situations
+1.
+- What? Laura struggles to find places to recycle specific items.
+- How? She either gives up or relies on outdated internet searches.
+- Why? There’s no reliable, up to date source for this information.
+
+2.
+- What? Laura wants to recycle, but location info is often incorrect or incomplete.
+- How? She ends up wasting time going to places that are closed or don’t accept what she has.
+- Why? Online information is unreliable, making recycling inconvenient.
+
+3.
+- What? Laura finds recycling important but sometimes lacks motivation.
+- How? She recycles only when it’s easy or when she’s reminded.
+- Why? There’s no incentive or immediate benefit, so it feels like extra effort.
+
+4.
+- What? Laura worries that people might forget to use the app.
+- How? She suggests notifications with tips or reminders.
+- Why? People need small nudges to build habits like recycling.
 
