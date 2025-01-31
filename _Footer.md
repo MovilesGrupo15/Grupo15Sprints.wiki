@@ -4,7 +4,7 @@
 
 - Daniel Gómez Rey - 202122586 - d.gomezr2@uniandes.edu.co
 
-- Integrante 3 - Codigo 3 - correo 3
+- Juan Guillermo Gutiérrez - 202122659 - jg.gutierrez@uniandes.edu.co
 
 - Integrante 4 - Codigo 4 - correo 4
 
