@@ -8,7 +8,7 @@
 # **Steps 2 and 4 are inside each interview, linked above**
 
 # **3. Interview summary**
-- [Audio summary](http://example.com)
+- [Audio summary](https://drive.google.com/file/d/1cm21jWlnkjLhF6ktZjN8pqSFbUEyXNd8/view?usp=sharing)
 
 # **5. Journey maps**
 - 1. Journey map for Recycling Points in Bogota:
@@ -39,7 +39,7 @@ The key feature of the application would be the ability to use a phone’s camer
 ![image](https://github.com/user-attachments/assets/4dda6f23-f74a-43be-8777-3c95917f09f3)
 
 # **7. Blueprint and video**
-- [Blueprint](https://drive.google.com/file/d/1kt5rBag-pA_A9RmbHflt9gZ2C0XsRWy1/view?usp=sharing)
-- [Video](https://drive.google.com/file/d/1cm21jWlnkjLhF6ktZjN8pqSFbUEyXNd8/view?usp=sharing)
+- [Blueprint](http://example.com)
+- [Video](https://drive.google.com/file/d/1kt5rBag-pA_A9RmbHflt9gZ2C0XsRWy1/view?usp=sharing)
 
 
