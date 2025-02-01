@@ -1,4 +1,4 @@
-**Interview Structure**
+# Interview Structure
 
 **1. Introduction (Purpose: Understand the interviewee's background, mode of transportation, and parking habits.)**
 
@@ -22,7 +22,7 @@
 *   Why do you prefer the SD building? Is it related to security or other factors?
 *   Is there anything related to making a decision on whether to use your car or public transportation?
 
-**Interview Transcript**
+## Interview Transcript
 
 **Interviewer:** Good morning, how are you?
 
