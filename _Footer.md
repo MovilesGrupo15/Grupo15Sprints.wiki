@@ -6,6 +6,6 @@
 
 - Juan Guillermo Gutiérrez - 202122659 - jg.gutierrez@uniandes.edu.co
 
-- Integrante 4 - Codigo 4 - correo 4
+- Juan Nicolas Garcia - 201717860 - jn.garciae@uniandes.edu.co
 
 - Gabriel Dicelis Ramos - 201920847 - g.dicelis@uniandes.edu.co
