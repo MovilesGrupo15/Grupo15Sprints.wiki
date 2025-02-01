@@ -4,36 +4,14 @@
 ## - [Recycling points in Bogotá](Recycling-Points-in-Bogota)
 ## - [Parking problems at Uniandes](Parking-problems-at-Universidad-de-los-Andes)
 
-# **2. Interview Structures**
+# **Steps 2 and 4 are inside each interview, linked above**
 
-## Food Waste in Bogotá
-### - Can you tell me a bit about your relation to food? Are you mostly a consumer? Are you Mostly a producer?
-Purpose: To understand the interviewee’s perspective and connection to the food system in Bogotá.
+# **3. Interview summary**
+- [Audio summary](http://example.com)
 
-### - How often do you encounter or think about food waste in your daily life?
-Purpose: To check about the interviewee’s awareness about food waste.
+# **5. Journey maps**
 
-### - What do you think are the main causes of food waste in Bogotá?
-Purpose: To identify the interviewee’s perception of the root causes of food waste.
-
-### - How do you feel food waste impacts the city or its people?
-Purpose: To understand the interviewee’s perspective on the social and economic consequences of food waste.
-
-### - Have you noticed any challenges or barriers to reducing food waste in your environment?
-Purpose: Validate the obstacles that contribute to the problem.
-
-### - Are you aware of any initiatives or programs that aim to reduce food waste in Bogotá? 
-Purpose: To understand the interviewee’s knowledge of existing efforts and assess their effectiveness.
-
-### - If there were an app to connect businesses with surplus food to people or charities in need, how likely would you be to use it or recommend it?
-Purpose: To explore the interviewee's perspective on digital solutions.
-
-### - What features or functionalities would you expect or want in such an app?
-Purpose: To identify user expectations for a potential App Solution.
-
-
-
-## Brain Storming Description:
+# **6. Brain Storming Description**
 
 The first solution for the recycling problem was to use blockchain or WEB3 to decentralize the solution for an issue that inherently requires decentralization. The idea is to implement a reward system for every kilogram of properly sorted recyclable waste. This way, the community becomes more actively involved, and waste collection becomes more efficient.  
 We came up with this idea after recalling someone who was working on a machine that could receive sorted waste and process it to facilitate reuse. For example, it would turn organic waste into compost and compact plastic for easier recycling.
