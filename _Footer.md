@@ -1,6 +1,6 @@
 ## En este repositorio se encontrará todo el trabajo correspondiente a los sprints del curso
 
-- Integrante 1 - Codigo 1 - correo 1
+- Juan David Guevara Arevalo - 202116875 - jd.guevaraa1@uniandes.edu.co
 
 - Daniel Gómez Rey - 202122586 - d.gomezr2@uniandes.edu.co
 
