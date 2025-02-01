@@ -10,6 +10,10 @@
 - [Audio summary](http://example.com)
 
 # **5. Journey maps**
+- 1. Journey map for Recycling Points in Bogota:
+![imagen](https://github.com/user-attachments/assets/f14862d2-c410-4f00-83e2-23f07e6e17ab)
+
+- 2. Journey map for ....
 
 # **6. Brain Storming Description**
 
@@ -33,5 +37,8 @@ The key feature of the application would be the ability to use a phone’s camer
 
 ![image](https://github.com/user-attachments/assets/4dda6f23-f74a-43be-8777-3c95917f09f3)
 
+# **7. Blueprint and video**
+- [Blueprint](http://example.com)
+- [Video](http://example.com)
 
 
