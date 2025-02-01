@@ -14,7 +14,9 @@
 - 1. Journey map for Recycling Points in Bogota:
 ![imagen](https://github.com/user-attachments/assets/f14862d2-c410-4f00-83e2-23f07e6e17ab)
 
-- 2. Journey map for ....
+- 2. Journey map for Parking at Universidad de los Andes: Jose David's Experience
+![Jose David contemplates driving to the university, aware that the SD building might be full, forcing him to either wait in line or seek alternative parking](https://github.com/user-attachments/assets/9bdb6850-5caf-4bb2-acb5-95b8eb43adc4)
+
 
 # **6. Brain Storming Description**
 
