@@ -1,8 +1,9 @@
 # **1. List of the problems addressed by the group** 
-## - [Food waste in Bogotá](Food-Waste-in-Bogota)
-## - Clothes in Bogotá
-## - [Recycling points in Bogotá](Recycling-Points-in-Bogota)
-## - [Parking problems at Uniandes](Parking-problems-at-Universidad-de-los-Andes)
+## - [Food waste in Bogotá](Food-Waste-in-Bogota) (Juan Guillermo)
+## - [Clothes in Bogota 1](Clothes-in-Bogota-1) (Nicolas)
+## - [Clothes in Bogota 2](Clothes-in-Bogota-2) (Gabriel)
+## - [Recycling points in Bogotá](Recycling-Points-in-Bogota) (Daniel)
+## - [Parking problems at Uniandes](Parking-problems-at-Universidad-de-los-Andes) (Juan David)
 
 # **Steps 2 and 4 are inside each interview, linked above**
 
