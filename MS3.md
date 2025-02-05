@@ -1,1 +1,32 @@
-Inicial
+# **1. Detailed brainstorming process** 
+After conducting interviews on various problem areas, we reached two key conclusions:
+* Although food waste is a significant issue, we realized that an app might not be the best solution. People who are most in need of food are often in situations of poverty and do not have access to smartphones, making a mobile-based approach ineffective.
+* The idea of a parking app was also discarded because there are already well-established solutions, and the university’s parking fees are prohibitively expensive, making it an unattractive problem to address.
+With these insights, we decided to focus on the other two problems we selected, recycling and second-hand clothing reuse.
+
+Our brainstorming process generated 4 key ideas:
+- 1. Blockchain-Based Recycling Rewards: A decentralized system using blockchain or Web3 to incentivize proper waste sorting by rewarding users for each kilogram of correctly classified recyclables. This concept stemmed from discussions about existing technologies that process and repurpose waste efficiently.
+- 2. Second-Hand Clothing Donation App: A platform connecting NGOs with individuals looking to donate used clothing, inspired by the potential of Google Ads to increase visibility for donation centers.
+- 3. Clothing Repair Service Platform: An application that connects users with businesses specializing in clothing repair, aiming to revive the culture of fixing garments rather than discarding them.
+- 4. Recycling Point Locator with Rewards: An app mapping designated recycling points, incorporating a camera-based waste identification feature and a reward system for users. This idea was suggested by our professor and aligned well with the capabilities of a mobile application.
+
+Evidence:
+![imagen](https://github.com/user-attachments/assets/5ab79f6e-9d61-41f0-b093-61f03a66c869)
+![imagen](https://github.com/user-attachments/assets/a42d5c32-78cf-48b7-8677-7997eb48a04f)
+![imagen](https://github.com/user-attachments/assets/69d351d6-bf65-4342-aa23-ae075621558d)
+
+
+# **2. Decision process** 
+To select our final project, we used divergence and convergence strategies. Initially, we explored multiple solutions through brainstorming, then narrowed them down based on feasibility, impact, and alignment with mobile application capabilities. After evaluating our options, we concluded that the Recycling Point Locator with Rewards was the most suitable solution. This decision was based on 4 key factors:
+- 1. Relevance to a Mobile Application: The app leverages smartphone features like geolocation and camera-based waste identification, making it a practical and scalable solution.
+- 2. User Engagement: The reward system encourages active participation in recycling, increasing community involvement.
+- 3. Feasibility: Compared to blockchain-based solutions, this approach is easier to implement with existing technology and resources.
+- 4. Social and Environmental Impact: Providing clear recycling guidance and incentives can significantly improve waste management practices.
+
+Thus, we selected the Recycling Point Locator with Rewards as our final project, as it best aligns with the class objectives and our capabilities.
+
+# **3. Empathy maps** 
+
+# **4. Personas** 
+
+# **5. Description of the solution of the problem** 
