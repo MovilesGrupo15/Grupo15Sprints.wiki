@@ -70,7 +70,8 @@ Does:
 
 - 4. (Juan Guillermo)
 
-![image](https://github.com/user-attachments/assets/3119c74f-9900-4caf-838d-736cd1fa4f7f)
+![image](https://github.com/user-attachments/assets/813e551e-c98f-4c86-902c-fff91175f368)
+
 
 - 5. (Nicolas)
 
