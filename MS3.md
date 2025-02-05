@@ -63,8 +63,8 @@ Does:
 - 2.
 ![imagen](https://github.com/user-attachments/assets/f50758ca-c29e-47a4-b7d0-2e692abc42a7)
 
+![image](https://github.com/user-attachments/assets/0fe409d7-dc7f-4dc1-b097-e1a5a1e5bce7)
 
-![image](https://github.com/user-attachments/assets/2dd4c63e-f1c6-49b4-af67-6f610dcfd551)
 
  
 # **4. Personas** 
