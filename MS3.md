@@ -38,11 +38,13 @@ Thinks:
  * "There's so much waste going to the landfill that could be recycled!"
  * "How can we get residents to use this app?"
  * "We need a better way to manage waste in this building."
+
 Sees:
  * "I see large amounts of trash being generated that could potentially be recycled."
  * "Residents seem confused or unaware of proper recycling practices."
  * "There's a lack of convenient recycling options in the area."
  * "I've seen media coverage on environmental issues and the benefits of recycling."
+
 Feels:
  * "I'm frustrated with the current waste situation and the difficulty of recycling in Bogota."
  * "I'm concerned about the environmental impact of the building's waste."
@@ -51,6 +53,7 @@ Feels:
  * "I want a cleaner and more environmentally friendly building."
  * "I want to potentially save money on waste disposal costs in the long term."
  * "I want to create a sense of community around sustainability among the residents."
+
 Does:
  * "I currently oversee waste management in the building, which likely involves contracting waste disposal services."
  * "I've tried to educate residents on recycling but lack an effective system."
