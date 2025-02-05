@@ -28,7 +28,7 @@ Thus, we selected the Recycling Point Locator with Rewards as our final project,
 # **3. Empathy maps** 
 
 
-- 1. *Empathy Map for a Residential Building Owner in Bogota*
+- 1. *Empathy Map for a Residential Building Owner in Bogota* (Juan David)
 
 ### Who are we empathizing with?
 
@@ -60,13 +60,19 @@ Does:
  * "I'm researching solutions to improve recycling rates."
  * "I might implement the recycling app in the building."
 
-- 2.
+- 2. (Daniel)
+
 ![imagen](https://github.com/user-attachments/assets/f50758ca-c29e-47a4-b7d0-2e692abc42a7)
+
+- 3. (Gabriel)
 
 ![image](https://github.com/user-attachments/assets/0fe409d7-dc7f-4dc1-b097-e1a5a1e5bce7)
 
+- 4. (Juan Guillermo)
+
 ![image](https://github.com/user-attachments/assets/3119c74f-9900-4caf-838d-736cd1fa4f7f)
 
+- 5. (Nicolas)
 
 
  
