@@ -32,33 +32,30 @@ Thus, we selected the Recycling Point Locator with Rewards as our final project,
 
 ### Who are we empathizing with?
 
-The owner of a residential building in Bogota. They are concerned about the amount of waste generated in their building. They likely manage the building's operations or are responsible for its overall well-being. Their role is to facilitate a solution for better waste management.
+The owner of a residential building in Bogota. They are concerned about the amount of waste generated in their building.
 
-### What do they need to DO?
-
-They need to implement a system that encourages residents to recycle. They need to make it easy for residents to find recycling points. They might need to communicate the benefits of the new app and recycling process to residents. They will know they were successful if recycling rates increase and waste disposal decreases in the building.
-
-### What do they SEE?
-
-They see large amounts of trash being generated that could potentially be recycled. They may see residents confused or unaware of proper recycling practices. They might see a lack of convenient recycling options in the area. They may be reading about or seeing media coverage on environmental issues or the benefits of recycling.
-
-### What do they SAY?
-
-They might express frustration about the current waste situation: "There's so much waste going to the landfill that could be recycled!" They might ask questions about implementing the app: "How can we get residents to use this app?" or "How does the reward system work?" They may express a desire for a solution: "We need a better way to manage waste in this building."
-
-### What do they DO?
-
-They currently oversee waste management in the building, which likely involves contracting waste disposal services. They may try to educate residents on recycling but lack an effective system. They might be researching solutions to improve recycling rates. They might implement the recycling app in the building.
-
-### What do they HEAR?
-
-They might hear complaints from residents about the lack of recycling options. They might hear from colleagues or other building owners about waste management challenges. They might hear news reports about the difficulty of recycling in Bogota. They may be hearing second-hand that residents are not incentivized to recycle.
-
-### What do they THINK and FEEL?
-
-*Pains:* Frustrated with the current waste situation and the difficulty of recycling in Bogota. Concerned about the environmental impact of the building's waste. Anxious about the cost of waste disposal.
-
-*Gains:* Hopeful that the app will increase recycling rates and reduce waste. Desire a cleaner and more environmentally friendly building. Wants to potentially save money on waste disposal costs in the long term. Wants to create a sense of community around sustainability among the residents.
+Thinks:
+ * "There's so much waste going to the landfill that could be recycled!"
+ * "How can we get residents to use this app?"
+ * "We need a better way to manage waste in this building."
+Sees:
+ * "I see large amounts of trash being generated that could potentially be recycled."
+ * "Residents seem confused or unaware of proper recycling practices."
+ * "There's a lack of convenient recycling options in the area."
+ * "I've seen media coverage on environmental issues and the benefits of recycling."
+Feels:
+ * "I'm frustrated with the current waste situation and the difficulty of recycling in Bogota."
+ * "I'm concerned about the environmental impact of the building's waste."
+ * "I'm anxious about the cost of waste disposal."
+ * "I'm hopeful that the app will increase recycling rates and reduce waste."
+ * "I want a cleaner and more environmentally friendly building."
+ * "I want to potentially save money on waste disposal costs in the long term."
+ * "I want to create a sense of community around sustainability among the residents."
+Does:
+ * "I currently oversee waste management in the building, which likely involves contracting waste disposal services."
+ * "I've tried to educate residents on recycling but lack an effective system."
+ * "I'm researching solutions to improve recycling rates."
+ * "I might implement the recycling app in the building."
 
 
 # **4. Personas** 
