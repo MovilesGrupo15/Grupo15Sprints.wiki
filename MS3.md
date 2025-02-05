@@ -65,6 +65,9 @@ Does:
 
 ![image](https://github.com/user-attachments/assets/0fe409d7-dc7f-4dc1-b097-e1a5a1e5bce7)
 
+![image](https://github.com/user-attachments/assets/3119c74f-9900-4caf-838d-736cd1fa4f7f)
+
+
 
  
 # **4. Personas** 
