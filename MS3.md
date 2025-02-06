@@ -86,8 +86,6 @@ Does:
 
 Our proposed solution is a mobile application designed to promote and facilitate recycling in Bogotá by helping users locate designated recycling points and offering incentives for proper waste disposal.  
 
-The app will feature an interactive map that allows users to find the nearest recycling stations based on their current location. These points will accept various types of waste, including paper, plastic, metal, glass, and organic materials, as well as specialized items like electronic waste and light bulbs.  
-
-To encourage participation, the application will implement a reward system where users can earn discounts or gifts from partner companies, stores, and environmentally conscious businesses. Additionally, the app will include an AI-powered scanner that allows users to identify waste types by scanning them with their phone's camera, helping them determine the correct disposal method.  
+The app will feature an interactive map that allows users to find the nearest recycling stations based on their current location. These points will accept various types of waste, including paper, plastic, metal, glass, and organic materials, as well as specialized items like electronic waste and light bulbs. To encourage participation, the application will implement a reward system where users can earn discounts or gifts from partner companies, stores, and environmentally conscious businesses. Additionally, the app will include an AI-powered scanner that allows users to identify waste types by scanning them with their phone's camera, helping them determine the correct disposal method.  
 
 By increasing awareness, providing convenient recycling locations, and offering tangible incentives, this app aims to reduce waste mismanagement in Bogotá and foster a culture of sustainability and environmental responsibility.
