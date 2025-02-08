@@ -28,37 +28,10 @@ Thus, we selected the Recycling Point Locator with Rewards as our final project,
 # **3. Empathy maps** 
 
 
-- 1. *Empathy Map for a Residential Building Owner in Bogota* (Juan David)
+- 1. (Juan David)
 
-### Who are we empathizing with?
+![Empathy map Template_2025-02-08_03-22-28](https://github.com/user-attachments/assets/5a25b834-7170-4e5a-8cad-167f46c384a7)
 
-The owner of a residential building in Bogota. They are concerned about the amount of waste generated in their building.
-
-Thinks:
- * "There's so much waste going to the landfill that could be recycled!"
- * "How can we get residents to use this app?"
- * "We need a better way to manage waste in this building."
-
-Sees:
- * "I see large amounts of trash being generated that could potentially be recycled."
- * "Residents seem confused or unaware of proper recycling practices."
- * "There's a lack of convenient recycling options in the area."
- * "I've seen media coverage on environmental issues and the benefits of recycling."
-
-Feels:
- * "I'm frustrated with the current waste situation and the difficulty of recycling in Bogota."
- * "I'm concerned about the environmental impact of the building's waste."
- * "I'm anxious about the cost of waste disposal."
- * "I'm hopeful that the app will increase recycling rates and reduce waste."
- * "I want a cleaner and more environmentally friendly building."
- * "I want to potentially save money on waste disposal costs in the long term."
- * "I want to create a sense of community around sustainability among the residents."
-
-Does:
- * "I currently oversee waste management in the building, which likely involves contracting waste disposal services."
- * "I've tried to educate residents on recycling but lack an effective system."
- * "I'm researching solutions to improve recycling rates."
- * "I might implement the recycling app in the building."
 
 - 2. (Daniel)
 
