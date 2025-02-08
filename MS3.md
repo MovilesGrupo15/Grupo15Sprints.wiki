@@ -78,8 +78,9 @@ Does:
 
  
 # **4. Personas** 
-
+- 1.
 ![image](https://github.com/user-attachments/assets/ee2c9875-9c53-48c0-9735-59cbdd081e0d)
+- 2.
 ![Persona2](https://github.com/user-attachments/assets/c7ce664a-e37e-4c41-9a9c-45a2bf9a8b83)
 
 
