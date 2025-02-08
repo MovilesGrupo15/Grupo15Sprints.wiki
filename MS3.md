@@ -48,6 +48,8 @@ Thus, we selected the Recycling Point Locator with Rewards as our final project,
 
 - 5. (Nicolas)
 
+![EmpathyMap](https://github.com/user-attachments/assets/7be424bb-1295-4970-bd24-43537857ba17)
+
 
  
 # **4. Personas** 
