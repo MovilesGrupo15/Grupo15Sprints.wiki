@@ -9,5 +9,5 @@ Our mobile application will provide an interactive map that helps users locate t
 
 
 
-### 2
+### 2: Analytics Persona
 ![image](https://github.com/user-attachments/assets/e7cfb8d8-c0c7-4e82-9879-88f968ed12f0)
