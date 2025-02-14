@@ -1,4 +1,4 @@
-### 1
+## **1. Problem and Proposed Solution**
 ### **Problem Description**  
 Bogotá has multiple designated recycling points for different types of waste, such as paper, plastic, metal, glass, organic materials, electronic waste, and light bulbs. However, most people are unaware of these locations, leading to improper waste disposal and missed recycling opportunities. A solution is needed to help citizens easily find the nearest recycling points and encourage proper waste management.  
 
@@ -9,5 +9,5 @@ Our mobile application will provide an interactive map that helps users locate t
 
 
 
-### 2: Analytics Persona
+## **2. Analytics Persona**
 ![image](https://github.com/user-attachments/assets/e7cfb8d8-c0c7-4e82-9879-88f968ed12f0)
