@@ -66,5 +66,38 @@ Our mobile application will provide an interactive map that helps users locate t
 
 ## **5. 10 Business questions**
 
+### Type 1:
+
+**What are the peak days and times of app usage in Bogotá?**
+
+*Peak usage times are usefull because it would help to know when to push notifications or run promotions in order to implement a revenue model, and to understand and predict the server load. In addition, the first place to implement the application is Bogotá.*
+
+### Type 2:
+
+**How accurately does the app's real-time image recognition identify common recyclable material?**
+
+*Miss-recognitions would affect importantly the user experiewnce, so a feedback method will be available in the application in order to respond this question.*
+
+**How clearly and effective does the app direct users to the nearest appropriate recycling points for the identified material?**
+
+*When multiple kind of materials, the application must provide the most effective places or combinations to allow the user recycle in the softest possible way.*
+
+**How easy and reliable do users find the process of scanning the NFC tag at the recycling point to claim their reward?**
+
+*This is a critical step of the process, since it is the one that will have the reward process involved*
+
+### Type 3:
+
+**How can we implement a comprehensive, searchable recycling guide section within the app to educate users on proper waste disposal practices?**
+
+*This question would address a way to extend or create a recycling culture in the cities where we implement it, which is an essensial part of the problem we're addressing.*
+
+**What percentage of users are actively utilizing the real-time image recognition feature for waste identification, as opposed to directly uploading an image or searching the map to find recycling points?**
+
+*Meassurement about our key feature is very important*
+
+**What is the distribution of recycled material types based on NFC tag scans, and are there any material types that are significantly underrepresented?**
+
+*This measure is a kind of external factor, however it affetcs directly the usage of our features*
 
 ## **6. VD Map**
