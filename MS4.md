@@ -62,6 +62,7 @@ Our mobile application will provide an interactive map that helps users locate t
 **Solution:** The AI scanner can recognize hazardous tech components like lithium batteries or toxic materials, and provide guidance for safe disposal at certified locations.
 
 ## **4. Context Canvas**
+![Context Canvas](https://github.com/user-attachments/assets/0920ae88-2a35-4862-8098-dee76d13f79c)
 
 
 ## **5. 10 Business questions**
