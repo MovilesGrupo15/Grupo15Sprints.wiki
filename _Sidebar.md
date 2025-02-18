@@ -1,6 +1,6 @@
 # [Home](Home)
 
-# [Sprint 1](Sprint1)
+# [Sprint 1](Sprint-1)
   >  [MS2](MS2)
   >  [MS3](MS3)
   >  [MS4](MS4)
