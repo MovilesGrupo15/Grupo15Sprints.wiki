@@ -32,7 +32,6 @@ Thus, we selected the Recycling Point Locator with Rewards as our final project,
 
 ![Empathy map Template_2025-02-08_03-22-28](https://github.com/user-attachments/assets/5a25b834-7170-4e5a-8cad-167f46c384a7)
 
-
 - 2. (Daniel)
 
 ![imagen](https://github.com/user-attachments/assets/f50758ca-c29e-47a4-b7d0-2e692abc42a7)
