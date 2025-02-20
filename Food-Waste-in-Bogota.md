@@ -22,3 +22,7 @@ Purpose: To explore the interviewee's perspective on digital solutions.
 
 ### - What features or functionalities would you expect or want in such an app?
 Purpose: To identify user expectations for a potential App Solution.
+
+
+# Full Interview:
+https://drive.google.com/file/d/1EBA_uCMR12D4hNgZsjkTN_GBNghK3sKy/view?usp=sharing
