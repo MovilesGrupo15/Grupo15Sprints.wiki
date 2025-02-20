@@ -25,4 +25,31 @@ Purpose: To identify user expectations for a potential App Solution.
 
 
 # Full Interview:
-https://drive.google.com/file/d/1EBA_uCMR12D4hNgZsjkTN_GBNghK3sKy/view?usp=sharing
+https://drive.google.com/file/d/1-1lJerv8Waca8izdzDvb3X-bi4wkl_or/view?usp=sharing
+
+
+# Complete situations
+
+## Situation 1: The interviewee does not think about food waste that often
+What: He was puzzled by the question of thinking about food waste.
+How: Every time he eats he tries not to leave anything on the plate as he always has.
+Why: You rarely go out to eat at restaurants and it's only when you see people leaving a lot of food on their plates that you think about waste.
+Who: He is a 20-year-old man who is not surrounded by situations where food waste is evident.
+
+## Situation 2: The interviewee knows .
+What: He knows that there are everyday situations in which food is wasted.
+How: He observes how food businesses sometimes do more than they need to to satisfy the customer.
+Why: He knows that standardized portions of food plates are not appropriate for a diverse number of customers who may eat very little or may eat a lot.
+Who: 20-year-old man inferring the reasons behind food waste.
+
+## Situation 3: The interviewee can think of some consequences of food waste.
+What: He can see the consequences of food waste in the city.
+How: Sometimes he is a spectator of garbage cans whose capacity is exceeded by the amount of food that was not consumed.
+Why: He believes this is a consequence because there were people who grew these foods only for them to meet their end in a trash can on the street.
+Who: 20-year-old man who thinks that food waste is a shame for those who grow it.
+
+## Situation 4: The interviewee thinks of few reasons to deal with food waste.
+What: He thinks that lack of interest is what doesn't solve food waste.
+How: The fact of not seeing initiatives that combat this problem is evidence that they do not exist.
+Why: He thinks that if people were really interested in stopping this problem, they would have heard of an initiative about it.
+Who: 20-year-old man who doesn't think people are interested in stopping food waste.
