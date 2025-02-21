@@ -135,8 +135,39 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 ## **7. VD Map**
 
 
-## **9. Functional Scenarios**
+## **8. Functional Scenarios**
+- 1. (Need) I want to quickly identify if an old motherboard can be recycled, (Expected Outcome) so I can dispose of it properly.
+(Interaction) I snap a photo of the motherboard using the EcoSnap AI scanner, and the app detects that it contains hazardous materials, directing me to a certified e-waste disposal center nearby.
 
+- 2. (Need) I want to find a place to recycle tetrapak, (Expected Outcome) so I don’t have to store it at home indefinitely.
+(Interaction) I open the map and filter by “Tetrapak”, and the app highlights the nearest verified drop-off point, including its address, hours of operation, and user reviews.
+
+- 3. (Precondition) I arrive at a recycling station listed in the app, but it has been permanently closed.
+(Need) I want to report that this recycling point is no longer active, (Expected Outcome) so other users don’t waste time traveling here.
+(Interaction) I tap “Report issue” in the app, add a photo, and select “Closed” as the issue type. The app asks if I want to suggest an alternative location, which I confirm.
+
+- 4. (Need) I want to earn points for recycling my old phone charger, (Expected Outcome) so I can redeem them for discounts on ecofriendly products.
+(Interaction) After dropping off my charger at a verified collection point, I scan the NFC tag at the location. The app confirms my action and adds 20 EcoPoints to my account.
+
+- 5. (Precondition) I scanned a plastic container last week but haven’t taken it to a recycling point.
+(Need) I want to be reminded to recycle it, (Expected Outcome) so I don’t end up throwing it away in the wrong bin.
+(Interaction) EcoSnap sends a push notification: “You scanned a plastic container last week, ready to recycle? Here’s the nearest drop off point!”.
+
+- 6. (Need) I need to dispose of a large batch of e-waste from my repair shop, (Expected Outcome) so I can free up space in my workspace.
+(Interaction) I request a bulk pickup through the app, selecting “Electronic Waste” and entering my business address. The app matches me with an approved recycling partner, schedules a pickup, and confirms the estimated pickup time.
+
+- 7. (Need) I want to understand how to prepare glass bottles for recycling, (Expected Outcome) so I don’t contaminate the recycling bin.
+(Interaction) I scan a bottle label with the AI scanner, and EcoSnap displays a step-by-step guide, explaining that I need to remove caps, rinse the bottle, and avoid mixing it with ceramics.
+
+- 8. (Precondition) I am in an area with low internet connectivity and need to find a recycling point for paper waste.
+(Need) I want to access the recycling map offline, (Expected Outcome) so I can still find a suitable drop-off location.
+(Interaction) Since I downloaded the offline map for my area, I open the app, navigate to “Offline Recycling Points”, and find the nearest paper recycling station without needing internet access.
+
+- 9. (Need) I want to recycle both batteries and a laptop charger, (Expected Outcome) so I can avoid multiple trips.
+(Interaction) I select multiple waste types in the app (“Batteries” + “Chargers”), and EcoSnap optimizes a route, showing me a single location that accepts both, if available.
+
+- 10. (Need) I want to track how much waste my family has recycled, (Expected Outcome) so I can show my kids the impact we’re making.
+(Interaction) I check the “My Impact” section, where the app shows that my family has recycled 15 kg of plastic, saved 100L of water, and reduced CO2 emissions by 3 kg this month.
 
 ## **9. Quality Scenarios**
 
