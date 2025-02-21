@@ -3,13 +3,13 @@
 Bogotá has multiple designated recycling points for different types of waste, such as paper, plastic, metal, glass, organic materials, electronic waste, and light bulbs. However, most people are unaware of these locations, leading to improper waste disposal and missed recycling opportunities. A solution is needed to help citizens easily find the nearest recycling points and encourage proper waste management.  
 
 ### **Solution Description**  
-Our mobile application will provide an interactive map that helps users locate the nearest recycling points based on their current location. The app will also feature an AI-powered scanner to identify waste types and suggest the correct disposal method. Additionally, users will receive rewards, such as discounts or gifts from eco-friendly businesses, for properly recycling their waste. This solution aims to increase recycling awareness, promote sustainable habits, and reduce environmental impact in Bogotá.
+EcoSnap, our mobile application, will provide an interactive map that helps users locate the nearest recycling points based on their current location. The app will also feature an AI-powered scanner to identify waste types and suggest the correct disposal method. Additionally, users will receive rewards, such as discounts or gifts from eco-friendly businesses, for properly recycling their waste. This solution aims to increase recycling awareness, promote sustainable habits, and reduce environmental impact in Bogotá.
 
 ### **Revenue Model**
-
+EcoSnap's revenue model is based on native ads within the recycling map and a gamified rewards system with brand sponsorhips. Businesses handling recycling, ecofriendly brands, and sustainable stores can pay to appear as featured locations or sponsor ads near relevant recycling categories, ensuring non intrusive, context aware advertising. Additionally, brands can sponsor rewards, allowing users to redeempoints earned from recycling for discounts and ecofriednly products. This model integrates monetization while enhancing user engagement and promoting sustainable businesses.
 
 ### **Value Proposal**
-
+EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly identifies your waste, guiding you to the nearest verified recycling point. Earn rewards for making eco-friendly choices while reducing environmental impact. No more guessing, just scan, recycle, and contribute to a greener Bogotá.
 
 ## **2. Problems-Alternatives-Solutions (PAS) list**
 ### 1.
