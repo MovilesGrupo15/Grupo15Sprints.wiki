@@ -169,85 +169,70 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 - 10. (Need) I want to track how much waste my family has recycled, (Expected Outcome) so I can show my kids the impact we’re making.
 (Interaction) I check the “My Impact” section, where the app shows that my family has recycled 15 kg of plastic, saved 100L of water, and reduced CO2 emissions by 3 kg this month.
 
+
+
 ## **9. Quality Scenarios**
 
-
 ### **1. Waste Scanning in Low-Light Conditions**  
-- **Quality attributes:** Usability, accessibility, resilience  
-- **App status and context:** The user attempts to scan waste using their smartphone camera.  
-- **Changes in the context:** The user is in a dimly lit environment or using a low-quality camera.  
-- **System reaction:** The AI adjusts the image brightness and contrast to improve detection. If the image is still unclear, the app prompts the user to take another photo with better lighting.  
+- Quality attributes: Usability, accessibility, resilience  
+- App status and context: The user attempts to scan waste using their smartphone camera.  
+- Changes in the context: The user is in a dimly lit environment or using a low-quality camera.  
+- System reaction: The AI adjusts the image brightness and contrast to improve detection. If the image is still unclear, the app prompts the user to take another photo with better lighting.  
 
 
 ### **2. Internet Connection Loss While Searching for Recycling Points**  
-- **Quality attributes:** Eventual connectivity, resilience  
-- **App status and context:** The user searches for nearby recycling points in the app.  
-- **Changes in the context:** The internet connection is suddenly lost or becomes unstable.  
-- **System reaction:** The app displays the last loaded recycling points from cache and allows access to offline maps. Once the connection is restored, the app syncs the data again.  
-
----
+- Quality attributes: Eventual connectivity, resilience  
+- App status and context: The user searches for nearby recycling points in the app.  
+- Changes in the context: The internet connection is suddenly lost or becomes unstable.  
+- System reaction: The app displays the last loaded recycling points from cache and allows access to offline maps. Once the connection is restored, the app syncs the data again.  
 
 ### **3. Memory Pressure on the Phone Due to Large Images**  
-- **Quality attributes:** Performance, responsiveness  
-- **App status and context:** The app displays high-quality images of recyclable products in a catalog.  
-- **Changes in the context:** Many apps are open in the background, and the system starts reclaiming memory.  
-- **System reaction:** The app loads lower-resolution images and optimizes memory usage to prevent crashes.  
-
----
+- Quality attributes: Performance, responsiveness  
+- App status and context: The app displays high-quality images of recyclable products in a catalog.  
+- Changes in the context: Many apps are open in the background, and the system starts reclaiming memory.  
+- System reaction: The app loads lower-resolution images and optimizes memory usage to prevent crashes.  
 
 ### **4. Low Battery While Using the App**  
-- **Quality attributes:** Energy efficiency, performance  
-- **App status and context:** The user is exploring the app and using the waste scanning function.  
-- **Changes in the context:** The phone’s battery level drops below 10%.  
-- **System reaction:** The app activates a "low power mode," reducing animations and background processing.  
-
----
+- Quality attributes: Energy efficiency, performance  
+- App status and context: The user is exploring the app and using the waste scanning function.  
+- Changes in the context: The phone’s battery level drops below 10%.  
+- System reaction: The app activates a "low power mode," reducing animations and background processing.  
 
 ### **5. GPS Failure While Searching for Nearby Recycling Points**  
-- **Quality attributes:** Availability, usability  
-- **App status and context:** The user attempts to find the nearest recycling point via geolocation.  
-- **Changes in the context:** The phone's GPS does not provide an accurate location or is disabled.  
-- **System reaction:** The app prompts the user to enter their location manually or uses the last known location.  
-
----
+- Quality attributes: Availability, usability  
+- App status and context: The user attempts to find the nearest recycling point via geolocation.  
+- Changes in the context: The phone's GPS does not provide an accurate location or is disabled.  
+- System reaction: The app prompts the user to enter their location manually or uses the last known location.  
 
 ### **6. Data Overload in the Recycling Database**  
-- **Quality attributes:** Scalability, availability  
-- **App status and context:** The app is handling multiple simultaneous queries about recycling points.  
-- **Changes in the context:** The number of users increases significantly, generating high server load.  
-- **System reaction:** The app distributes queries across multiple servers and displays cached data while processing new queries.  
-
----
+- Quality attributes: Scalability, availability  
+- App status and context: The app is handling multiple simultaneous queries about recycling points.  
+- Changes in the context: The number of users increases significantly, generating high server load.  
+- System reaction: The app distributes queries across multiple servers and displays cached data while processing new queries.  
 
 ### **7. Accessibility for Visually Impaired Users**  
-- **Quality attributes:** Accessibility, usability  
-- **App status and context:** A visually impaired user tries to navigate the app.  
-- **Changes in the context:** The user enables a screen reader or voice commands.  
-- **System reaction:** The app provides compatibility with screen readers, image descriptions, and voice command navigation.  
-
----
+- Quality attributes: Accessibility, usability  
+- App status and context: A visually impaired user tries to navigate the app.  
+- Changes in the context: The user enables a screen reader or voice commands.  
+- System reaction: The app provides compatibility with screen readers, image descriptions, and voice command navigation.  
 
 ### **8. Security in Managing Recycling Rewards**  
-- **Quality attributes:** Security, integrity  
-- **App status and context:** The user accumulates points in the app for recycling and uses them for discounts or rewards.  
-- **Changes in the context:** A user attempts to manipulate points or conduct fraudulent transactions.  
-- **System reaction:** The app verifies data authenticity before processing rewards and notifies users of any suspicious activity.  
-
----
+- Quality attributes: Security, integrity  
+- App status and context: The user accumulates points in the app for recycling and uses them for discounts or rewards.  
+- Changes in the context: A user attempts to manipulate points or conduct fraudulent transactions.  
+- System reaction: The app verifies data authenticity before processing rewards and notifies users of any suspicious activity.  
 
 ### **9. High Traffic During Environmental Campaigns**  
-- **Quality attributes:** Scalability, performance  
-- **App status and context:** The city launches a recycling campaign, and many users access the app simultaneously.  
-- **Changes in the context:** The app’s traffic suddenly multiplies, causing service slowdowns.  
-- **System reaction:** A load-balancing system is activated to distribute requests across multiple servers and maintain app stability.  
-
----
+- Quality attributes: Scalability, performance  
+- App status and context: The city launches a recycling campaign, and many users access the app simultaneously.  
+- Changes in the context: The app’s traffic suddenly multiplies, causing service slowdowns.  
+- System reaction: A load-balancing system is activated to distribute requests across multiple servers and maintain app stability.  
 
 ### **10. User in an Area Without Nearby Recycling Points**  
-- **Quality attributes:** Availability, usability  
-- **App status and context:** The user searches for nearby recycling points in the app.  
-- **Changes in the context:** No recycling points are registered in their area.  
-- **System reaction:** The app suggests nearby points in other zones and allows users to report new recycling locations.  
+- Quality attributes: Availability, usability  
+- App status and context: The user searches for nearby recycling points in the app.  
+- Changes in the context: No recycling points are registered in their area.  
+- System reaction: The app suggests nearby points in other zones and allows users to report new recycling locations.  
 
 
 
