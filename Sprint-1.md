@@ -121,6 +121,12 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 
 **How relevant and unobtrusive do users find the advertisements from associated stores displayed within the app, and do these ads provide value to their recycling or ecologic experience?**
 
+*This measure would help us to evaluate not only the user experience related with the ads, but the effectiveness of our revenue model, which is crucial to maintain the application working.*
+
+**How up-to-date and accurate do users find the information provided within the app regarding recycling point locations, accepted materials, and any temporary closures or disruptions?**
+
+*Depending on external factors is always a critical part of an application, as delivery services, most of the user experience depends on an external agent that can ruin the process, that's way it is very important to meassure how accurate is the information provided by external agents so it does not ruin the experience provided by our application.* 
+
 ### Type 3:
 
 **How can we implement a comprehensive, searchable recycling guide section within the app to educate users on proper waste disposal practices?**
