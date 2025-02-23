@@ -105,6 +105,10 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 
 *Peak usage times are usefull because it would help to know when to push notifications or run promotions in order to implement a revenue model, and to understand and predict the server load. In addition, the first place to implement the application is Bogotá.*
 
+**What are the most common sequences of feature usage within a typical user session?**
+
+*This app telemetry would help to understand is the expected designed flow is effective enough for the user, so it can help to iterate over the screens organization. It also can be use to know the usage of multiple features in the application*
+
 ### Type 2:
 
 **How accurately does the app's real-time image recognition identify common recyclable material?**
@@ -140,6 +144,10 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 **What is the distribution of recycled material types based on NFC tag scans, and are there any material types that are significantly underrepresented?**
 
 *This measure is a kind of external factor, however it affetcs directly the usage of our features*
+
+**What are the potential benefits and key features of a community forum within the recycling app, and how would it support the app's goals?**
+
+*Since the main goal of the application is to grow the recycling culture. Community discussion about related topics would help to achieve this goal so this is something that we could definitely evaluate as a new feature in the application*
 
 ## **7. VD Map**
 
