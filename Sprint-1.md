@@ -149,7 +149,19 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 
 *Since the main goal of the application is to grow the recycling culture. Community discussion about related topics would help to achieve this goal so this is something that we could definitely evaluate as a new feature in the application*
 
+### Type 4:
+**How can we convert our aggregated recycling data into simple, actionable insights that truly resonate with users and energize local recycling initiatives?**
+
+*It would help promoting engagement and being able to target specific groups of people.*
+
+### Type 5:
+**How can we transform real user experiences with image recognition and NFC scanning into breakthrough features,such as an interactive, gamified recycling guide, that not only simplify recycling but also delight our users?**
+
+*It would help improving the user experience, making it somewhat easier and improving the users learning*
+
 ## **7. VD Map**
+![Ecosnap-VD-MAP](https://github.com/user-attachments/assets/30a83888-8a4c-45e4-90fe-785076f6aae7)
+https://drive.google.com/file/d/1-j8vXdR6Hw_-EvqmGCGZEacnxC0jI5n1/view?usp=sharing
 
 
 ## **8. Functional Scenarios**
