@@ -101,5 +101,18 @@ Our mobile application will provide an interactive map that helps users locate t
 
 *This measure is a kind of external factor, however it affetcs directly the usage of our features*
 
+### Type 4:
+**How can we convert our aggregated recycling data into simple, actionable insights that truly resonate with users and energize local recycling initiatives?**
+
+*It would help promoting engagement and being able to target specific groups of people.*
+
+### Type 5:
+**How can we transform real user experiences with image recognition and NFC scanning into breakthrough features,such as an interactive, gamified recycling guide, that not only simplify recycling but also delight our users?**
+
+*It would help improving the user experience, making it somewhat easier and improving the users learning*
+
 ## **6. VD Map**
-![test2](https://github.com/user-attachments/assets/57ed935f-bb8e-4ae7-bec9-6f2c4311bcf7)
+Link: https://drive.google.com/file/d/1-j8vXdR6Hw_-EvqmGCGZEacnxC0jI5n1/view?usp=sharing
+
+![Ecosnap-VD-MAP](https://github.com/user-attachments/assets/23849aef-726b-46ba-a747-5309d6a3347d)
+
