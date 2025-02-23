@@ -118,6 +118,8 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 
 *This is a critical step of the process, since it is the one that will have the reward process involved*
 
+**How relevant and unobtrusive do users find the advertisements from associated stores displayed within the app, and do these ads provide value to their recycling or ecologic experience?**
+
 ### Type 3:
 
 **How can we implement a comprehensive, searchable recycling guide section within the app to educate users on proper waste disposal practices?**
