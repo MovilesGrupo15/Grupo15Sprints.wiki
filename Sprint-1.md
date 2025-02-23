@@ -64,7 +64,8 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 
 
 ## **3. Context Canvas**
-![Context Canvas](https://github.com/user-attachments/assets/0920ae88-2a35-4862-8098-dee76d13f79c)
+![context canvas](https://github.com/user-attachments/assets/c0be6172-d7ae-48c2-a959-b1bca12a3b10)
+
 
 ## **4. Personas**
 ### Prospective personas
