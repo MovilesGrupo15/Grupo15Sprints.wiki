@@ -237,7 +237,10 @@ EcoSnap makes recycling effortless. Just snap a photo, and our AI instantly iden
 - Changes in the context: No recycling points are registered in their area.  
 - System reaction: The app suggests nearby points in other zones and allows users to report new recycling locations.  
 
+---
 
+## **Ethics Component:**
+https://drive.google.com/file/d/1IGaXf0RkBlAX2ejghAcL8RyS80hS92ct/view?usp=sharing
 
 
 ## (Los demas puntos son evaluados en el Viva Voce)
