@@ -102,3 +102,4 @@ Our mobile application will provide an interactive map that helps users locate t
 *This measure is a kind of external factor, however it affetcs directly the usage of our features*
 
 ## **6. VD Map**
+![test2](https://github.com/user-attachments/assets/57ed935f-bb8e-4ae7-bec9-6f2c4311bcf7)
