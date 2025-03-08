@@ -30,7 +30,8 @@ The tentative font is Nunito, it matches the vibe and theme of the app
 ![image](https://github.com/user-attachments/assets/cded5868-9c59-46be-acb0-e03f0bb03837)
 
 ## Images
-![image](https://github.com/user-attachments/assets/e2cf82e8-017a-4672-926e-aec250cb2756)
+![image](https://github.com/user-attachments/assets/ecb8359f-02fc-4e1b-ad97-c2f200087f3a)
+
 
 ## Prototype Link
 https://www.figma.com/proto/nJcoJcMLxobiaWGz2kkOan/Untitled?node-id=104-7&p=f&t=Ql9bxTAmtWN3ujoE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=19%3A52
