@@ -1,14 +1,13 @@
 ## **1. Business Questions to be implemented**
-### **Type 1:**
-- What are the peak days and times of app usage in Bogotá?
+| **ID** | **Implemented in**      | **Type**                                      | **Question**                                                                 | **Rationale**                                                                                                                       |
+|--------|-------------------------|-----------------------------------------------|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| **1**  | **Analytics Engine**     | **Type 1 - App's Telemetry**                 | What are the peak days and times of app usage in Bogotá?                     | Understanding user activity helps in optimizing server load, scheduling notifications, and planning marketing campaigns. It also helps predict demand for recycling services. |
+| **2**  | **Analytics Engine**     | **Type 2 - Direct User Experience Improvement** | How accurately does the app's real-time image recognition identify common recyclable materials? | AI model performance is critical for user trust. Tracking accuracy allows for continuous improvements, reducing misclassification errors, and refining AI training data. |
+| **3**  | **Analytics Engine**     | **Type 2 - Direct User Experience Improvement** | How up-to-date and accurate do users find the information provided within the app regarding recycling point locations, accepted materials, and any temporary closures or disruptions? | Recycling point data must remain reliable. If users report outdated or incorrect info, we can improve crowdsourcing updates and collaborate with recycling centers. |
+| **4**  | **Analytics Engine**     | **Type 3 - Features Analysis**               | What percentage of users are actively utilizing the real-time image recognition feature for waste identification, as opposed to directly uploading an image or searching the map to find recycling points? | Helps measure engagement with the AI scanner vs. manual input. If adoption is low, we may need UX improvements, onboarding tutorials, or incentives. |
+| **5**  | **Analytics Engine**     | **Type 3 - Features Analysis**               | What is the distribution of recycled material types based on picture scans, and are there any material types that are significantly underrepresented? | Identifying underrepresented materials allows us to improve awareness campaigns, enhance AI detection, and provide incentives for recycling specific waste types. |
 
-### **Type 2:**
-- How accurately does the app's real-time image recognition identify common recyclable material?
-- How up-to-date and accurate do users find the information provided within the app regarding recycling point locations, accepted materials, and any temporary closures or disruptions?
 
-### **Type 3:**
-- What percentage of users are actively utilizing the real-time image recognition feature for waste identification, as opposed to directly uploading an image or searching the map to find recycling points?
-- What is the distribution of recycled material types based on pictures scans, and are there any material types that are significantly underrepresented?
 
 ## **2. Analytics Pipeline**
 
