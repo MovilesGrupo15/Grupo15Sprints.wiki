@@ -9,3 +9,9 @@
 ### **Type 3:**
 - What percentage of users are actively utilizing the real-time image recognition feature for waste identification, as opposed to directly uploading an image or searching the map to find recycling points?
 - What is the distribution of recycled material types based on pictures scans, and are there any material types that are significantly underrepresented?
+
+## **2. Analytics Pipeline**
+
+## **3. Architectural Design**
+
+## **4. Implemented Features**
