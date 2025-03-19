@@ -10,6 +10,9 @@
 
 
 ## **2. Analytics Pipeline**
+![imagen](https://github.com/user-attachments/assets/baef4a6f-0eb1-4356-9b35-ce32d337787a)
+
+
 
 ## **3. Architectural Design**
 
