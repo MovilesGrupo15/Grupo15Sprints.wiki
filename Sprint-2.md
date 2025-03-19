@@ -12,6 +12,17 @@
 ## **2. Analytics Pipeline**
 ![imagen](https://github.com/user-attachments/assets/baef4a6f-0eb1-4356-9b35-ce32d337787a)
 
+Above is the EcoSnap Analytics Pipeline, designed to efficiently collect, process, and analyze data while ensuring scalability and real time insights. Each layer was chosen based on the app’s functionalities, technology compatibility, and performance requirements.
+
+For the data source layer, the pipeline collects structured and unstructured data from the EcoSnap mobile app, GPS location tracking, AI scanner logs, and external recycling APIs. This combination allows us to capture user behavior, material classification accuracy, and recycling center information.
+
+The ingestion & integration layer relies on Firebase Analytics, REST API, and Pub/Sub messaging to efficiently transmit real-time and batch data to storage. This ensures that high-frequency events, such as AI scanner interactions and user feedback, are handled asynchronously without overloading the system.
+
+For storage, we use Google BigQuery for structured data, Firebase Firestore for real-time app data, and Google Cloud Storage for image files. This hybrid approach allows fast querying for analytics while supporting AI training with image data.
+
+In the processing & computation layer, we employ Apache Spark for batch analytics and Apache Flink for real-time event processing. This enables us to track feature adoption rates, AI scanner performance, and peak usage patterns. Additionally, an AI model feedback loop ensures continuous learning by refining waste classification based on real-world user interactions.
+
+Lastly, in the presentation layer, we utilize Power BI and Google Data Studio for dashboard visualizations, providing insights on user engagement, material recycling trends, and system performance. Additionally, in-app notifications inform users about personalized recycling tips and feature usage updates.
 
 
 ## **3. Architectural Design**
