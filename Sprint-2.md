@@ -27,4 +27,13 @@ Lastly, in the presentation layer, we utilize Power BI and Google Data Studio fo
 
 ## **3. Architectural Design**
 
+The General MVC Architecture is ideal for this application as it ensures a clear separation between business logic (Model) and presentation (View), with the Controller acting as an intermediary to handle user requests. This structure allows the five team members to work in parallel on specific components, improving development efficiency. Additionally, it supports the integration of multiple design patterns in different modules, enhancing scalability and maintainability.
+![image](https://github.com/user-attachments/assets/9e050d1b-d94a-4937-9889-13d8513768f1)
+
+
+
+
+
+
+
 ## **4. Implemented Features**
