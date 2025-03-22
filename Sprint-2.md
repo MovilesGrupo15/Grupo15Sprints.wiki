@@ -45,12 +45,12 @@ The MVVM Pattern for Login (implemented in Flutter) is well suited for handling 
 
 
 
-The Factory Pattern for Recycling Point Search (implemented in Kotlin) is used for managing different search types in an efficient way. It allows the creation of search handlers based on the waste type that the scanner can classify, allowing object creation logic to simplify the client code. This approach enhances scalability, making it easy to add new search types in the future while maintaining a consistent interface across all search implementations.
+The Factory Pattern for Recycling Points (implemented in Kotlin) focuses on creating recycling points. It encapsulates object creation, ensures a consistent interface for map interaction, and allows easy expansion with new points. This improves flexibility and keeps the implementation aligned with backend data.
 ![image](https://github.com/user-attachments/assets/3a3d9e03-cfc3-489a-8555-9e201a3bfeb7)
 
 
 
-The Publish-Subscriber Pattern for Camera Identification (implemented in Kotlin) is well suited for handling image capture and processing efficiently. It decouples image capture from processing, allowing multiple components such as the image processor, UI updates, and recycling suggestions to react to a single event. This pattern makes it easy to add new subscribers without modifying existing code and is ideal for asynchronous operations, ensuring smooth image processing and a responsive user experience.
+The Publish-Subscriber Pattern for the Camera (implemented in KotlinKotlin) improves asynchronous processing and modularity by using BackendPublisher as a central hub. It receives images, processes them with Machine Learning, and publishes results to multiple subscribers like view, map, and user profile. This decoupled architecture ensures real-time updates, enhancing user experience by displaying results instantly.
 ![image](https://github.com/user-attachments/assets/877a484b-93b8-44e8-b2be-c2408d12011f)
 
 
