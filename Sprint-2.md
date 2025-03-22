@@ -78,5 +78,7 @@ The Sequence Diagram for Waste Identification provides a detailed visualization 
 |--------|----------|--------------------|----------|----------------|
 | **1** | **Near recycling points** | **Daniel** | **a) Location sensor, and f) External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
 
+| **1** | **Near recycling points** | **Daniel** | **a) Location sensor, and f) External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
+
 ## **5. Ethics video**
 https://drive.google.com/file/d/1lO93RA7ZkuFZiHCxENVfGQhZBj4qLb04/view?usp=sharing
