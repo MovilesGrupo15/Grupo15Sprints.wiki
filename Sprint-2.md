@@ -31,7 +31,7 @@ The General MVC Architecture is ideal for this application as it ensures a clear
 ![image](https://github.com/user-attachments/assets/9e050d1b-d94a-4937-9889-13d8513768f1)
 
 
-The Mediator Pattern for the Home Map (implemented in Flutter) is ideal for managing map functionality as it reduces coupling between components such as filters, location, and points of interest. By centralizing communication through the Mediator, it simplifies state management and allows for easier addition of new features, such as filters. This approach enhances modularity, making the map component more scalable and maintainable within the Flutter application.
+The Mediator Pattern for the Home Map (implemented in Flutter) is used for managing map functionality as it reduces coupling between components such as filters, location, and points of interest. By centralizing communication through the Mediator, it simplifies state management and allows for easier addition of new features, such as filters. This approach enhances modularity, making the map component more scalable and maintainable within the Flutter application.
 ![imagen](https://github.com/user-attachments/assets/7e08f579-4e88-4134-a687-936b57c62e23)
 - The MapMediator acts as the central coordinator.
 - The UI (MapView) sends requests to the mediator, for example: "fetch my location" or "load recycling points"
@@ -45,7 +45,7 @@ The MVVM Pattern for Login (implemented in Flutter) is well suited for handling 
 
 
 
-The Factory Pattern for Recycling Point Search (implemented in Kotlin) is ideal for managing different search types efficiently. It allows the creation of specialized search handlers based on the waste type, encapsulating the object creation logic to simplify the client code. This approach enhances scalability, making it easy to add new search types in the future while maintaining a consistent interface across all search implementations.
+The Factory Pattern for Recycling Point Search (implemented in Kotlin) is used for managing different search types in an efficient way. It allows the creation of search handlers based on the waste type that the scanner can classify, allowing object creation logic to simplify the client code. This approach enhances scalability, making it easy to add new search types in the future while maintaining a consistent interface across all search implementations.
 ![image](https://github.com/user-attachments/assets/3a3d9e03-cfc3-489a-8555-9e201a3bfeb7)
 
 
