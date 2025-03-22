@@ -32,7 +32,11 @@ The General MVC Architecture is ideal for this application as it ensures a clear
 
 
 The Mediator Pattern for the Home Map (Flutter) is ideal for managing map functionality as it reduces coupling between components such as filters, location, and points of interest. By centralizing communication through the Mediator, it simplifies state management and allows for easier addition of new features, such as filters. This approach enhances modularity, making the map component more scalable and maintainable within the Flutter application.
-![image](https://github.com/user-attachments/assets/52a49f9b-e280-42ab-a75d-81e2b3b99257)
+![imagen](https://github.com/user-attachments/assets/7e08f579-4e88-4134-a687-936b57c62e23)
+- The MapMediator acts as the central coordinator.
+- The UI (MapView) sends requests to the mediator, for example: "fetch my location" or "load recycling points"
+- The mediator handles these requests by contacting the Location Service and the Recycling Repository.
+- Once the data is ready, the mediator notifies the UI via ChangeNotifier, triggering a UI update.
 
 
 The MVVM Pattern for Login (Flutter) is well suited for handling authentication as it clearly separates the UI (View) from the business logic (ViewModel). This structure enables efficient bidirectional data binding, ensuring seamless synchronization between the interface and underlying logic. Additionally, it simplifies unit testing by isolating business logic and effectively manages UI states throughout the login process, improving maintainability and scalability.
