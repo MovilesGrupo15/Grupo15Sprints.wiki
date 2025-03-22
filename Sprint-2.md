@@ -31,7 +31,7 @@ The General MVC Architecture is ideal for this application as it ensures a clear
 ![image](https://github.com/user-attachments/assets/9e050d1b-d94a-4937-9889-13d8513768f1)
 
 
-The Mediator Pattern for the Home Map (Flutter) is ideal for managing map functionality as it reduces coupling between components such as filters, location, and points of interest. By centralizing communication through the Mediator, it simplifies state management and allows for easier addition of new features, such as filters. This approach enhances modularity, making the map component more scalable and maintainable within the Flutter application.
+The Mediator Pattern for the Home Map (implemented in Flutter) is ideal for managing map functionality as it reduces coupling between components such as filters, location, and points of interest. By centralizing communication through the Mediator, it simplifies state management and allows for easier addition of new features, such as filters. This approach enhances modularity, making the map component more scalable and maintainable within the Flutter application.
 ![imagen](https://github.com/user-attachments/assets/7e08f579-4e88-4134-a687-936b57c62e23)
 - The MapMediator acts as the central coordinator.
 - The UI (MapView) sends requests to the mediator, for example: "fetch my location" or "load recycling points"
@@ -40,22 +40,22 @@ The Mediator Pattern for the Home Map (Flutter) is ideal for managing map functi
 
 
 
-The MVVM Pattern for Login (Flutter) is well suited for handling authentication as it clearly separates the UI (View) from the business logic (ViewModel). This structure enables efficient bidirectional data binding, ensuring seamless synchronization between the interface and underlying logic. Additionally, it simplifies unit testing by isolating business logic and effectively manages UI states throughout the login process, improving maintainability and scalability.
+The MVVM Pattern for Login (implemented in Flutter) is well suited for handling authentication as it clearly separates the UI (View) from the business logic (ViewModel). This structure enables efficient bidirectional data binding, ensuring seamless synchronization between the interface and underlying logic. Additionally, it simplifies unit testing by isolating business logic and effectively manages UI states throughout the login process, improving maintainability and scalability.
 ![image](https://github.com/user-attachments/assets/cac00c1a-406c-4574-87ce-b8df63744dca)
 
 
 
-The Factory Pattern for Recycling Point Search (Kotlin) is ideal for managing different search types efficiently. It allows the creation of specialized search handlers based on the waste type, encapsulating the object creation logic to simplify the client code. This approach enhances scalability, making it easy to add new search types in the future while maintaining a consistent interface across all search implementations.
+The Factory Pattern for Recycling Point Search (implemented in Kotlin) is ideal for managing different search types efficiently. It allows the creation of specialized search handlers based on the waste type, encapsulating the object creation logic to simplify the client code. This approach enhances scalability, making it easy to add new search types in the future while maintaining a consistent interface across all search implementations.
 ![image](https://github.com/user-attachments/assets/3a3d9e03-cfc3-489a-8555-9e201a3bfeb7)
 
 
 
-The Publish-Subscriber Pattern for Camera Identification (Kotlin) is well suited for handling image capture and processing efficiently. It decouples image capture from processing, allowing multiple components such as the image processor, UI updates, and recycling suggestions to react to a single event. This pattern makes it easy to add new subscribers without modifying existing code and is ideal for asynchronous operations, ensuring smooth image processing and a responsive user experience.
+The Publish-Subscriber Pattern for Camera Identification (implemented in Kotlin) is well suited for handling image capture and processing efficiently. It decouples image capture from processing, allowing multiple components such as the image processor, UI updates, and recycling suggestions to react to a single event. This pattern makes it easy to add new subscribers without modifying existing code and is ideal for asynchronous operations, ensuring smooth image processing and a responsive user experience.
 ![image](https://github.com/user-attachments/assets/877a484b-93b8-44e8-b2be-c2408d12011f)
 
 
 
-The Observer Pattern for Frontend-Backend Connection (Kotlin) is ideal for ensuring seamless communication between the user interface and backend. It keeps the frontend components synchronized with backend data, enabling real-time updates when changes occur. By decoupling the backend from the UI components, it enhances modularity and maintainability. This pattern also simplifies data update management across the entire application, ensuring a smooth and responsive user experience.
+The Observer Pattern for Frontend-Backend Connection (implemented in Kotlin) is ideal for ensuring seamless communication between the user interface and backend. It keeps the frontend components synchronized with backend data, enabling real-time updates when changes occur. By decoupling the backend from the UI components, it enhances modularity and maintainability. This pattern also simplifies data update management across the entire application, ensuring a smooth and responsive user experience.
 ![image](https://github.com/user-attachments/assets/0ca4032b-2a27-4b8e-a569-c789f72c5b0e)
 
 
