@@ -80,6 +80,7 @@ The Sequence Diagram for Waste Identification provides a detailed visualization 
 | **2** | **App Home Page (Observer in Kotlin)** | **Juan David Guevara** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
 | **3** | **Camera Scanner (Pub-Sub in Kotlin)** | **Nicolás García** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
 | **4** | **Near Recycling Points (Factory in Kotlin)** | **Juan Guillermo Gutiérrez** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/8879634c-f3cc-48dc-8aa1-26dfff9fa632)|
+| **5** | **Completar** | **Gabriel Dicelis Ramos** | **completar** |completar|
 
 
 
