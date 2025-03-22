@@ -63,3 +63,6 @@ The Sequence Diagram for Waste Identification provides a detailed visualization 
 
 
 ## **4. Implemented Features**
+| **ID** | **Name** | **Implemented by** | **Type** | **Screenshot** |
+|--------|----------|--------------------|----------|----------------|
+| **1** | **Near recycling points** | **Daniel** | **a) Location sensor, and f) External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
