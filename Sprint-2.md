@@ -39,28 +39,35 @@ The Mediator Pattern for the Home Map (Flutter) is ideal for managing map functi
 - Once the data is ready, the mediator notifies the UI via ChangeNotifier, triggering a UI update.
 
 
+
 The MVVM Pattern for Login (Flutter) is well suited for handling authentication as it clearly separates the UI (View) from the business logic (ViewModel). This structure enables efficient bidirectional data binding, ensuring seamless synchronization between the interface and underlying logic. Additionally, it simplifies unit testing by isolating business logic and effectively manages UI states throughout the login process, improving maintainability and scalability.
 ![image](https://github.com/user-attachments/assets/cac00c1a-406c-4574-87ce-b8df63744dca)
 
 
+
 The Factory Pattern for Recycling Point Search (Kotlin) is ideal for managing different search types efficiently. It allows the creation of specialized search handlers based on the waste type, encapsulating the object creation logic to simplify the client code. This approach enhances scalability, making it easy to add new search types in the future while maintaining a consistent interface across all search implementations.
-![image](https://github.com/user-attachments/assets/622df3da-dead-43db-85c0-7e8ed2fdd2c4)
+![image](https://github.com/user-attachments/assets/3a3d9e03-cfc3-489a-8555-9e201a3bfeb7)
+
 
 
 The Publish-Subscriber Pattern for Camera Identification (Kotlin) is well suited for handling image capture and processing efficiently. It decouples image capture from processing, allowing multiple components such as the image processor, UI updates, and recycling suggestions to react to a single event. This pattern makes it easy to add new subscribers without modifying existing code and is ideal for asynchronous operations, ensuring smooth image processing and a responsive user experience.
-![image](https://github.com/user-attachments/assets/08d95b4f-31f0-4f48-bdd4-e3c2ac738456)
+![image](https://github.com/user-attachments/assets/877a484b-93b8-44e8-b2be-c2408d12011f)
+
 
 
 The Observer Pattern for Frontend-Backend Connection (Kotlin) is ideal for ensuring seamless communication between the user interface and backend. It keeps the frontend components synchronized with backend data, enabling real-time updates when changes occur. By decoupling the backend from the UI components, it enhances modularity and maintainability. This pattern also simplifies data update management across the entire application, ensuring a smooth and responsive user experience.
 ![image](https://github.com/user-attachments/assets/0ca4032b-2a27-4b8e-a569-c789f72c5b0e)
 
 
+
 The Integrated Architecture provides a comprehensive view of how all design patterns fit within the MVC framework. It clarifies interactions between subsystems, ensuring a structured and modular approach. By maintaining a clear separation of responsibilities, it enhances scalability and maintainability. Additionally, this architecture facilitates understanding of how different design patterns collaborate to optimize system functionality.
-![image](https://github.com/user-attachments/assets/fccc382b-177e-4489-9054-f518bf3ebeed)
+![image](https://github.com/user-attachments/assets/72b924e0-cb03-405d-98eb-b17b2af0f241)
+
 
 
 The Sequence Diagram for Waste Identification provides a detailed visualization of the entire identification process. It demonstrates how the Publish-Subscriber and Factory patterns interact to ensure modularity and efficiency. The diagram clarifies the communication flow between the frontend, backend, and machine learning service, ensuring a structured and scalable implementation. Additionally, it offers a user-centric perspective, illustrating how the system responds dynamically to user inputs.
-![image](https://github.com/user-attachments/assets/3ea6908b-72e4-422d-ac0e-39a53ec5dc1f)
+![image](https://github.com/user-attachments/assets/5bcdac69-3f5a-4977-b184-59d320989ad7)
+
 
 
 
