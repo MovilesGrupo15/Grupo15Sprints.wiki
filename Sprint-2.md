@@ -80,7 +80,7 @@ The Sequence Diagram for Waste Identification provides a detailed visualization 
 | **2** | **App Home Page (Observer in Kotlin)** | **Juan David Guevara** | **C: Context Aware when updating changes in backend** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
 | **3** | **Camera Scanner (Pub-Sub in Kotlin)** | **Nicolás García** | **A: Phone Sensor in the camera, B: User Experience in the waste recognition accuracy, D: Smart Feature in AI implementation, F: External Service in the training data for the AI** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
 | **4** | **Near Recycling Points (Factory in Kotlin)** | **Juan Guillermo Gutiérrez** | **A: Phone Sensor in the GPS, B: User Experience in the map navigability, F: External Service in the digital map used** |![image](https://github.com/user-attachments/assets/8879634c-f3cc-48dc-8aa1-26dfff9fa632)|
-| **5** | **Login Authentication** | **Gabriel Dicelis Ramos** | f) External Service (Firebase Authetication) |![image](https://github.com/user-attachments/assets/805e5545-3b31-4f2d-a69e-5bcbfc5d63cc)|
+| **5** | **Login Authentication** | **Gabriel Dicelis Ramos** | E: User Authentification in the login page implemented restrictions, F: External Service in Firebase Authetication |![image](https://github.com/user-attachments/assets/805e5545-3b31-4f2d-a69e-5bcbfc5d63cc)|
 
 
 
