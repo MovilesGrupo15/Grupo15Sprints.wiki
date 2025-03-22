@@ -76,10 +76,10 @@ The Sequence Diagram for Waste Identification provides a detailed visualization 
 ## **4. Implemented Features**
 | **ID** | **Name** | **Implemented by** | **Type** | **Screenshot** |
 |--------|----------|--------------------|----------|----------------|
-| **1** | **Near recycling points** | **Daniel Gómez Rey** | **a) Location sensor, and f) External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
-| **2** | **App Home Page** | **Juan David Guevara** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
-| **3** | **Near recycling points** | **Nicolás García** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
-| **3** | **Near recycling points** | **Nicolás García** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
+| **1** | **Near Recycling Points (Mediator in Flutter)** | **Daniel Gómez Rey** | **a) Location sensor, and f) External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
+| **2** | **App Home Page (Observer in Kotlin)** | **Juan David Guevara** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
+| **3** | **Camera Scanner (Pub-Sub in Kotlin)** | **Nicolás García** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
+| **4** | **Near Recycling Points (Factory in Kotlin)** | **Juan Guillermo Gutiérrez** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/8879634c-f3cc-48dc-8aa1-26dfff9fa632)|
 
 
 
