@@ -76,11 +76,11 @@ The Sequence Diagram for Waste Identification provides a detailed visualization 
 ## **4. Implemented Features**
 | **ID** | **Name** | **Implemented by** | **Type** | **Screenshot** |
 |--------|----------|--------------------|----------|----------------|
-| **1** | **Near Recycling Points (Mediator in Flutter)** | **Daniel Gómez Rey** | **A: Location sensor, F: External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
-| **2** | **App Home Page (Observer in Kotlin)** | **Juan David Guevara** | **C: Context Aware when updating changes in backend** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
-| **3** | **Camera Scanner (Pub-Sub in Kotlin)** | **Nicolás García** | **A: Phone Sensor in the camera, D: Smart Feature in AI implementation, F: External Service in the training data for the AI** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
-| **4** | **Near Recycling Points (Factory in Kotlin)** | **Juan Guillermo Gutiérrez** | **A: Phone Sensor in the GPS, F: External Service in the digital map used** |![image](https://github.com/user-attachments/assets/8879634c-f3cc-48dc-8aa1-26dfff9fa632)|
-| **5** | **Completar** | **Gabriel Dicelis Ramos** | **completar** |completar|
+| **1** | **Near Recycling Points (Mediator in Flutter)** | **Daniel Gómez Rey** | **a) Location sensor, and f) External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
+| **2** | **App Home Page (Observer in Kotlin)** | **Juan David Guevara** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
+| **3** | **Camera Scanner (Pub-Sub in Kotlin)** | **Nicolás García** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
+| **4** | **Near Recycling Points (Factory in Kotlin)** | **Juan Guillermo Gutiérrez** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/8879634c-f3cc-48dc-8aa1-26dfff9fa632)|
+| **5** | **Login Authentication** | **Gabriel Dicelis Ramos** | f) External Service (Firebase Authetication) |![image](https://github.com/user-attachments/assets/805e5545-3b31-4f2d-a69e-5bcbfc5d63cc)|
 
 
 
