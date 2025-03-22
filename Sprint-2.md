@@ -77,7 +77,15 @@ The Sequence Diagram for Waste Identification provides a detailed visualization 
 | **ID** | **Name** | **Implemented by** | **Type** | **Screenshot** |
 |--------|----------|--------------------|----------|----------------|
 | **1** | **Near recycling points** | **Daniel Gómez Rey** | **a) Location sensor, and f) External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
-| **2** | **Near recycling points** | **Juan David Guevara** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
+| **2** | **App Home Page** | **Juan David Guevara** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
+| **3** | **Near recycling points** | **Nicolás García** | **a) Location sensor, and f) External service (OpenStreetMap)** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
+
+
+
+
+
+
+
 
 ## **5. Ethics video**
 https://drive.google.com/file/d/1lO93RA7ZkuFZiHCxENVfGQhZBj4qLb04/view?usp=sharing
