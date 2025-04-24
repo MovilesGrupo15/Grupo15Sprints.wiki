@@ -3,7 +3,7 @@
 ## **2. Business Questions to be implemented**
 | **ID** | **Implemented in** | **Type** | **Question** | **Rationale** |
 |--------|--------------------|----------|--------------|---------------|
-| **1**  | **Analytics Engine** | **Type # - ** |  |  |
+| **1**  | **Analytics Engine** | **Type 2 - Direct User Experience Improvement** | How clearly and effective does the app direct users to the nearest appropriate recycling points for the identified material? |  |
 | **2**  | **Analytics Engine** | **Type # - ** |  |  |
 | **3**  | **Analytics Engine** | **Type # - ** |  |  |
 | **4**  | **Analytics Engine** | **Type # - ** |  |  |
