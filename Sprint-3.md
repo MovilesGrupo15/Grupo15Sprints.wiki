@@ -23,7 +23,7 @@ For users who have previously used the application, core functionality remains a
 | **6**  | Daniel | **Analytics Engine** | **Type 2 - Direct User Experience Improvement** | How clearly and effective does the app direct users to the nearest appropriate recycling points for the identified material? | When dealing with multiple kind of materials, the application must provide the most effective places or combinations to allow the user to recycle in the best possible way. |
 | **7**  | Juan Guillermo Gutiérrez | **Analytics Engine** | **Type #3 - New/deprecated Features** | How can we implement a comprenhensive, searchable recycling guide section with the app to educate users on proper waste disposal practices? | When the user is not sure about the methods they can use to dispose of waste, the application must provide a propper guide to solve their doubts. |
 | **8**  | Juan David Guevara | **Analytics Engine** | **Type #1 - App Telemetry** | What are the most common sequences of future usage withing a typical usser session? | Understanding the most common usage sequences helps optimize the user experience by anticipating user needs, streamlining navigation, and identifying opportunities for personalization or feature prioritization. |
-| **9**  |  | **Analytics Engine** | **Type # - ** |  |  |
+| **9**  | Gabriel Dicelis | **Analytics Engine** | **Type 4 - Aggregated data insights** | How can we convert our aggregated recycling data into simple, actionable insights that truly resonate with users and energize local recycling initiatives? | The application should provide relevant insights through an analytics pipeline to support decision-making in recycling initiatives. |
 | **10** |  | **Analytics Engine** | **Type # - ** |  |  |
 
 
