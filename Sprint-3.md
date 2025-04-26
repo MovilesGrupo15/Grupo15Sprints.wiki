@@ -39,6 +39,16 @@ For users who have previously used the application, core functionality remains a
 The app displays clear "Offline Mode" indicators, while navigation to features like the map remains enabled.
 Cached coupons are prioritized to maintain a smooth user experience.
 
+Regarding the map feature:
+| Scenario | Description | Behavior Implemented |
+|:---|:---|:---|
+| **Opening the map without internet** | When the user opens the main map and has no internet. | The app loads locally cached recycling points and displays a message. |
+| **Opening a recycling point detail without internet** | When the user taps on a recycling point but has no internet. | A dedicated offline page appears, with  options to return to the map, or send feedback of that point. |
+| **Trying to calculate a route (navigation) without internet** | When the user tries to navigate to a point but has no internet or server connection fails. | A friendly error page is shown with 3 options: Retry route calculation, Open in Google Maps, Return to map. |
+| **Losing connection after opening a recycling point detail** | The user enters a point with internet, but loses connection while browsing. | The navigation button disables, but the feedback button remains available. |
+| **Recovering connection after entering detail without internet** | After entering a recycling point with no internet, the connection comes back. | The app automatically reloads the full point details. |
+
+
 ## **2. Business Questions to be implemented**
 | **ID** | **Implemented by** | **Implemented in** | **Type** | **Question** | **Rationale** |
 |--------|--------------------|--------------------|----------|--------------|---------------|
