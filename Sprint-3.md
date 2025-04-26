@@ -63,6 +63,9 @@ Regarding the map feature:
 ### Kotlin:
 We employ a comprehensive multithreading architecture to maintain responsive user experiences across all application functions. The camera functionality operates on a three-thread system (photo capture, backend communication, and UI rendering), while map rendering processes marker loading in the background with intelligent limiting to prevent UI freezing. All network operations leverage Kotlin Coroutines for background processing, and storage operations run asynchronously to keep the main thread unblocked, resulting in smooth performance even during resource-intensive tasks like data serialization and location processing.
 
+### Flutter:
+To improve app responsiveness and avoid blocking the main UI thread during heavy operations, we applied multithreading using Flutter's compute() function. Specifically, when the app fetches and parses the recycling points list from the backend, the JSON parsing is offloaded to a separate isolate via compute(). This ensures that even when loading large datasets, the UI remains smooth and reactive for the user. The concurrency is automatically triggered when calling getRecyclingPoints(), which delegates the heavy JSON decoding to a background isolate. This prevents UI freezes and improves perceived performance, especially under slower networks or large responses.
+
 ## **4. Local Storage Managing Strategies**
 ### Flutter:
 The app uses Hive to locally store detailed information about recycling points, including their name, location, type of waste, and operating hours. This information is saved permanently on the device, allowing the app to access and display it even without an internet connection. Local storage ensures that users always have access to important point data without relying on a network connection.
