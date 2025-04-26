@@ -1,10 +1,27 @@
 ## **1. Eventual Connectivity Scenarios**
 
+### Kotlin:
+We have implemented a hybrid connectivity model that combines online data fetching with local storage mechanisms. The application prioritizes fresh data from the server when available but falls back to cached data during network outages. This approach is evident in the recycling points feature, where the app attempts to fetch the latest points of interest from the server while maintaining a local copy for offline access.
+For authentication, we've implemented anonymous login capabilities, allowing users to access core functionality even without a persistent connection. The app clearly communicates connection status to users through visual indicators in both the map interface by showing "Offline Mode" and the camera functionality, where connection status is prominently displayed.
+
+Scenario 1: Full Connectivity
+When fully connected, the application fetches real-time data from the server, displaying the most up-to-date recycling points on the map. The UI operates in regular mode with no connectivity warnings.
+
+Scenario 2: Intermittent Connectivity
+During temporary connection loss, the application transparently switches to cached data, displaying an "Offline Mode" indicator and a refresh button. When connectivity is restored, users can manually trigger a refresh to update the displayed information.
+
+Scenario 3: No Connectivity (First Launch)
+If a user launches the application for the first time without network connectivity, appropriate error messages are displayed with guidance on connectivity requirements for initial setup.
+
+Scenario 4: No Connectivity (Subsequent Use)
+For users who have previously used the application, core functionality remains available through cached data, with clear indicators about offline operation. The map displays previously downloaded recycling points prioritized by proximity to the user's last known location.
+
+
 ## **2. Business Questions to be implemented**
 | **ID** | **Implemented by** | **Implemented in** | **Type** | **Question** | **Rationale** |
 |--------|--------------------|--------------------|----------|--------------|---------------|
 | **6**  | Daniel | **Analytics Engine** | **Type 2 - Direct User Experience Improvement** | How clearly and effective does the app direct users to the nearest appropriate recycling points for the identified material? | When dealing with multiple kind of materials, the application must provide the most effective places or combinations to allow the user to recycle in the best possible way. |
-| **7**  |  | **Analytics Engine** | **Type # - ** |  |  |
+| **7**  | Juan Guillermo Gutiérrez | **Analytics Engine** | **Type #3 - New/deprecated Features** | How can we implement a comprenhensive, searchable recycling guide section with the app to educate users on proper waste disposal practices? | When the user is not sure about the methods they can use to dispose of waste, the application must provide a propper guide to solve their doubts. |
 | **8**  |  | **Analytics Engine** | **Type # - ** |  |  |
 | **9**  |  | **Analytics Engine** | **Type # - ** |  |  |
 | **10** |  | **Analytics Engine** | **Type # - ** |  |  |
@@ -12,9 +29,17 @@
 
 ## **3. Multi-threading/Concurrency Strategies**
 
+### Kotlin:
+We employ a comprehensive multithreading architecture to maintain responsive user experiences across all application functions. The camera functionality operates on a three-thread system (photo capture, backend communication, and UI rendering), while map rendering processes marker loading in the background with intelligent limiting to prevent UI freezing. All network operations leverage Kotlin Coroutines for background processing, and storage operations run asynchronously to keep the main thread unblocked, resulting in smooth performance even during resource-intensive tasks like data serialization and location processing.
+
 ## **4. Local Storage Managing Strategies**
 
+### Kotlin:
+Our local storage implementation utilizes SharedPreferences with Gson JSON serialization to efficiently cache recycling point data for offline access. The system selectively stores only essential information while implementing proximity-based prioritization algorithms that display the most relevant nearby points even without connectivity. This approach ensures persistent data across application sessions with transparent communication to users through clear "Offline Mode" indicators, balancing minimal storage footprint with maximized offline functionality.
+
 ## **5. Caching Strategies**
+
+### Kotlin:
 
 ## **6. Implemented Features**
 | **ID** | **Name** | **Implemented by** | **Type** | **Screenshot** |
