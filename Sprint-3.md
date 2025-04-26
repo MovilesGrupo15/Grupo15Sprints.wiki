@@ -66,6 +66,9 @@ Our local storage implementation utilizes CachedNetworkImage for automatic disk 
 The system selectively caches essential visual assets (coupon images) while relying on dynamic in-memory data handling during runtime to minimize storage overhead.
 Persistent login sessions and locally cached images ensure a consistent experience across application sessions, even when offline.
 
+### Kotlin: 
+LRU cache was selected because it ensures a fixed size memory store that automatically drops the least recently used entries when new data arrives, so recently accessed information is always ready but memory remains under control. Embedding the cache in the repository lets all data requests take advantage of performance gains without any extra work in the UI. The implementation uses only standard library primitives and simple synchronization, delivering a safe and lightweight way to improve response times while respecting mobile device constraints.
+
 ### Kotlin:
 
 ## **6. Implemented Features**
