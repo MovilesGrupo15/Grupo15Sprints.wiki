@@ -51,3 +51,4 @@ Our local storage implementation utilizes SharedPreferences with Gson JSON seria
 | **5** | **Near Recycling Points (Mediator in Flutter)** | **Daniel Gómez Rey** | **A: Location sensor, B: User Experience in the map navigability, F: External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
 
 ## **7. Ethics video**
+https://drive.google.com/file/d/1EK5Dk3jEwXybMoIrboxQ3woq2yI9YkNI/view?usp=sharing
