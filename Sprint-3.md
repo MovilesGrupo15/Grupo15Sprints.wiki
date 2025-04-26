@@ -90,7 +90,7 @@ LRU cache was selected because it ensures a fixed size memory store that automat
 | **2** | **App Home Page (Observer in Kotlin)** | **Juan David Guevara** | **C: Context Aware when updating changes in backend** |![image](https://github.com/user-attachments/assets/bb6e7fa3-bc73-408b-a24c-dbc8057bcfd4)|
 | **3** | **Near Recycling Points (Factory in Kotlin)** | **Juan Guillermo Gutiérrez** | **A: Phone Sensor in the GPS, B: User Experience in the map navigability, F: External Service in the digital map used** |![image](https://github.com/user-attachments/assets/8879634c-f3cc-48dc-8aa1-26dfff9fa632)|
 | **4** | **Camera Scanner (Pub-Sub in Kotlin)** | **Nicolás García** | **A: Phone Sensor in the camera, B: User Experience in the waste recognition accuracy, D: Smart Feature in AI implementation, F: External Service in the training data for the AI** |![image](https://github.com/user-attachments/assets/fc1a4567-caf8-4d19-bf93-f348e404b38f)|
-| **5** | **Near Recycling Points (Mediator in Flutter)** | **Daniel Gómez Rey** | **A: Location sensor, B: User Experience in the map navigability, F: External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/b2ee489a-ec3d-4450-ad9e-bd4cb976b67c)|
+| **5** | **Near Recycling Points (Mediator in Flutter)** | **Daniel Gómez Rey** | **A: Location sensor, B: User Experience in the map navigability, F: External service (OpenStreetMap)** |![imagen](https://github.com/user-attachments/assets/0dd0bb46-8ec1-42fb-9291-d1e28e527897)|
 
 ## **7. Ethics video**
 https://drive.google.com/file/d/1EK5Dk3jEwXybMoIrboxQ3woq2yI9YkNI/view?usp=sharing
