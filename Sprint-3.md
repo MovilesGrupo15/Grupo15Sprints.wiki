@@ -16,6 +16,28 @@ If a user launches the application for the first time without network connectivi
 Scenario 4: No Connectivity (Subsequent Use)
 For users who have previously used the application, core functionality remains available through cached data, with clear indicators about offline operation. The map displays previously downloaded recycling points prioritized by proximity to the user's last known location.
 
+### Flutter 
+We have implemented a hybrid connectivity model that combines online data fetching with local caching mechanisms.
+The application prioritizes fresh data from Firebase Firestore and Storage when available but falls back to cached data during network outages.
+This approach is evident in the coupons feature, where the app attempts to fetch the latest offers from the server while maintaining cached images locally for offline access.
+For authentication, we've implemented persistent session capabilities, allowing users to remain logged in even without a network connection.
+
+Scenario 1: Full Connectivity
+When fully connected, the application fetches real-time data from the server, displaying the most up-to-date coupons and allowing seamless navigation to the map view.
+
+Scenario 2: Intermittent Connectivity
+During temporary connection loss, the application transparently switches to cached images and previously loaded coupons.
+An "Offline Mode" banner is displayed at the top of the screen.
+Users can continue using the app without interruption, and upon restoring connectivity, data can be refreshed manually or automatically.
+
+Scenario 3: No Connectivity (First Launch)
+If a user launches the application for the first time without network connectivity, appropriate error messages are displayed, guiding users to establish a connection for initial data synchronization.
+Map functionality and real-time data fetching are restricted until the first online setup is completed.
+
+Scenario 4: No Connectivity (Subsequent Use)
+For users who have previously used the application, core functionality remains available through cached coupons and images.
+The app displays clear "Offline Mode" indicators, while navigation to features like the map remains enabled.
+Cached coupons are prioritized to maintain a smooth user experience.
 
 ## **2. Business Questions to be implemented**
 | **ID** | **Implemented by** | **Implemented in** | **Type** | **Question** | **Rationale** |
@@ -38,6 +60,11 @@ We employ a comprehensive multithreading architecture to maintain responsive use
 Our local storage implementation utilizes SharedPreferences with Gson JSON serialization to efficiently cache recycling point data for offline access. The system selectively stores only essential information while implementing proximity-based prioritization algorithms that display the most relevant nearby points even without connectivity. This approach ensures persistent data across application sessions with transparent communication to users through clear "Offline Mode" indicators, balancing minimal storage footprint with maximized offline functionality.
 
 ## **5. Caching Strategies**
+
+### Flutter: 
+Our local storage implementation utilizes CachedNetworkImage for automatic disk caching of images and leverages Firebase Authentication's built-in session persistence to maintain user authentication state.
+The system selectively caches essential visual assets (coupon images) while relying on dynamic in-memory data handling during runtime to minimize storage overhead.
+Persistent login sessions and locally cached images ensure a consistent experience across application sessions, even when offline.
 
 ### Kotlin:
 
