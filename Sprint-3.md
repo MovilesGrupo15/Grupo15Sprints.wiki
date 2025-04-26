@@ -60,26 +60,25 @@ Regarding the map feature:
 
 
 ## **3. Multi-threading/Concurrency Strategies**
-
 ### Kotlin:
 We employ a comprehensive multithreading architecture to maintain responsive user experiences across all application functions. The camera functionality operates on a three-thread system (photo capture, backend communication, and UI rendering), while map rendering processes marker loading in the background with intelligent limiting to prevent UI freezing. All network operations leverage Kotlin Coroutines for background processing, and storage operations run asynchronously to keep the main thread unblocked, resulting in smooth performance even during resource-intensive tasks like data serialization and location processing.
 
 ## **4. Local Storage Managing Strategies**
+### Flutter:
+The app uses Hive to locally store detailed information about recycling points, including their name, location, type of waste, and operating hours. This information is saved permanently on the device, allowing the app to access and display it even without an internet connection. Local storage ensures that users always have access to important point data without relying on a network connection.
 
 ### Kotlin:
 Our local storage implementation utilizes SharedPreferences with Gson JSON serialization to efficiently cache recycling point data for offline access. The system selectively stores only essential information while implementing proximity-based prioritization algorithms that display the most relevant nearby points even without connectivity. This approach ensures persistent data across application sessions with transparent communication to users through clear "Offline Mode" indicators, balancing minimal storage footprint with maximized offline functionality.
 
 ## **5. Caching Strategies**
-
-### Flutter: 
-Our local storage implementation utilizes CachedNetworkImage for automatic disk caching of images and leverages Firebase Authentication's built-in session persistence to maintain user authentication state.
+### Flutter:
+The app implements caching by automatically fetching all recycling points from the server every time the app detects an available internet connection at startup or refresh. This data is then saved locally to be reused in future sessions. This caching approach reduces loading times, minimizes unnecessary API calls, and ensures that users can quickly view points even when temporarily offline.
+We also utilize CachedNetworkImage for automatic disk caching of images and leverages Firebase Authentication's built-in session persistence to maintain user authentication state.
 The system selectively caches essential visual assets (coupon images) while relying on dynamic in-memory data handling during runtime to minimize storage overhead.
 Persistent login sessions and locally cached images ensure a consistent experience across application sessions, even when offline.
 
 ### Kotlin: 
 LRU cache was selected because it ensures a fixed size memory store that automatically drops the least recently used entries when new data arrives, so recently accessed information is always ready but memory remains under control. Embedding the cache in the repository lets all data requests take advantage of performance gains without any extra work in the UI. The implementation uses only standard library primitives and simple synchronization, delivering a safe and lightweight way to improve response times while respecting mobile device constraints.
-
-### Kotlin:
 
 ## **6. Implemented Features**
 | **ID** | **Name** | **Implemented by** | **Type** | **Screenshot** |
