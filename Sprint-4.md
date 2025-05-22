@@ -15,7 +15,7 @@
 
 ## **5. Eventual connectivity strategies**
 
-## **6. Local storage strategies*
+## **6. Local storage strategies**
 
 ## **7. Multithreading strategies**
 
