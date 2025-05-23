@@ -23,6 +23,10 @@ You're currently using ResolutionPreset.high, which produces large image files, 
 Why implement it:
 Right now, the capture button lives inside the main build() method of CameraView. This means any state change (like _isInitialized) triggers a rebuild of the entire widget tree—including the button, even though it doesn't need to change. By moving the button into a separate widget, you isolate it from unnecessary rebuilds. This lightens the render workload, improves UI responsiveness, and reduces battery consumption—especially in UI-heavy screens.
 
+Home Page 
+
+One key optimization for improving performance in HomeView is to extract the coupon card from the ListView.builder into its own StatelessWidget. Currently, each card is built inline, which means that on any rebuild—whether caused by state changes or navigation—all the coupon cards are recreated. By separating the card into a reusable widget, Flutter can avoid unnecessary rebuilds and better manage widget identity and rendering. This not only enhances scroll performance but also results in cleaner, more maintainable code and allows for the use of const constructors, further optimizing rendering.
+
 ## **4. List of features**
 
 ## **5. Eventual connectivity strategies**
