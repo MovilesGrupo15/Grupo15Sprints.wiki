@@ -48,3 +48,5 @@ To enhance the functionality and reliability of the camera feature, local storag
 ## **7. Multithreading strategies**
 
 ## **8. Caching strategies**
+
+## **9. Ethics video**
