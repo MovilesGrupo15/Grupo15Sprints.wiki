@@ -108,3 +108,4 @@ To enhance the functionality and reliability of the camera feature, local storag
 ## **8. Caching strategies**
 
 ## **9. Ethics video**
+https://drive.google.com/file/d/1TGvCr6Wu21SdCHJioRd_88sY5tDHqJ3f/view?usp=sharing
