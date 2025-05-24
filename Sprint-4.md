@@ -43,6 +43,10 @@ This code implements a reusable ByteArray pool to avoid allocating new arrays fo
 This code prevents the infinite accumulation of offers that previously caused memory leaks. It first removes duplicates by checking for existing offers with the same ID, then adds the new offer at the beginning. The critical part is currentOffers.take(maxOffers), which limits the number of offers to a maximum of 20, discarding the oldest ones. The lastRefreshTime implements a TTL mechanism to avoid unnecessary reloads, reducing the creation of TypeAdapter and String objects.
 
 
+![image](https://github.com/user-attachments/assets/a57ecc34-e767-4dcb-96ff-2252918e2bea)
+This code transforms the cache from a simple entry count tracker into a memory-aware system. calculateSize() computes the real byte size of different object types: Strings (2 bytes per character), Bitmaps (4 bytes per pixel), and Collections (with estimated content size). In put(), before adding an object, it checks whether it exceeds the memory limit (default is 8MB) and rejects objects that are too large. evictToMakeSpace() removes LRU items until enough space is available, effectively controlling total memory usage instead of just the number of entries.
+
+
 
 
 
