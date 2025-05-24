@@ -108,13 +108,22 @@ One key optimization for improving performance in HomeView is to extract the cou
 
 
 ## **5. Eventual connectivity strategies**
+Flutter:
+
+We designed the route history view to function offline by loading data from local storage when no connection is available. A red banner notifies users that they’re viewing cached data.
 
 kotlin 
 Offline-first architecture caches essential recycling point data and scan history locally using SharedPreferences, enabling core functionality when network is unavailable while queuing sync operations for later connectivity restoration.
 
 ## **6. Local storage strategies**
-Flutter
-Camera feature
+Flutter:
+
+Map feature:
+
+We used SharedPreferences to store each route visited locally as a JSON-encoded list. This allows persistent access to route history across app sessions, even without an internet connection.
+
+Camera feature:
+
 To enhance the functionality and reliability of the camera feature, local storage can be used to persist both the captured images and their related metadata. When a user takes a photo, the image file can be moved to a permanent directory using Flutter’s file system utilities. Alongside this, key metadata such as the file path, capture timestamp, and user confirmation status can be saved using Hive, a lightweight NoSQL database well-suited for Flutter apps. This approach enables the app to maintain a history of scans, work offline by queuing data for later upload, and offer a smoother user experience by retaining data across sessions or interruptions.
 
 
@@ -122,6 +131,9 @@ Kotlin
 Scan History feature uses SharedPreferences with JSON serialization to persist scan metadata including timestamps, detected types, and confidence scores, maintaining user engagement data across app sessions while implementing size limits to prevent storage bloat.
 
 ## **7. Multithreading strategies**
+Flutter:
+
+We used the compute() function when parsing large JSON route data to offload heavy computation from the main UI thread. This prevents UI jank and keeps navigation interactions smooth.
 
 kotlin 
 Camera scanning utilizes separate threads for image capture, ML processing, and UI updates to maintain responsive user experience, while map rendering processes recycling points in background threads with intelligent batching to prevent interface freezing.
