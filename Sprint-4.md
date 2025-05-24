@@ -70,6 +70,18 @@ App Performance Comparison
 
 
 ### Flutter 
+Map feature
+
+We implemented a micro-optimization in the MapMediator by avoiding unnecessary operations during the filtering of recycling points, which reduces per-frame workload and improves the app’s responsiveness when applying filters. Additionally, we removed unused dependencies and avoided redundant use of local storage libraries, which contributed to a reduction in the final APK size. These improvements resulted in smoother loading of recycling points and lower resource usage, while preserving the full functionality of the application.
+
+Before
+![imagen](https://github.com/user-attachments/assets/7d13f58c-bad9-4e65-af82-8178388932f9)
+![imagen](https://github.com/user-attachments/assets/0fc356cd-daa2-471e-baa3-56ab171064a7)
+
+After
+![imagen](https://github.com/user-attachments/assets/82604de1-d000-4f79-bc9d-80691eb06234)
+![imagen](https://github.com/user-attachments/assets/a97bf14e-74af-4702-8a68-ccb91071247b)
+
 
 Camera feature 
 
