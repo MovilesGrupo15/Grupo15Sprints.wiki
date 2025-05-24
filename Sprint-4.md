@@ -17,7 +17,7 @@ Camera feature
 
 1. Reduce camera resolution (ResolutionPreset.medium)
 Why implement it:
-You're currently using ResolutionPreset.high, which produces large image files, increases CPU and RAM usage, and can slow down the capture process—especially on mid-range or low-end devices. Switching to ResolutionPreset.medium provides sufficient visual quality for purposes like analyzing waste or displaying previews, while significantly lowering processing demands. This results in faster picture capture and better overall app performance.
+We are currently using ResolutionPreset.high, which produces large image files, increases CPU and RAM usage, and can slow down the capture process—especially on mid-range or low-end devices. Switching to ResolutionPreset.medium provides sufficient visual quality for purposes like analyzing waste or displaying previews, while significantly lowering processing demands. This results in faster picture capture and better overall app performance.
 
 2. Extract the capture button into its own StatelessWidget
 Why implement it:
