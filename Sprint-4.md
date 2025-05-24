@@ -39,6 +39,12 @@ This code implements a reusable ByteArray pool to avoid allocating new arrays fo
 
 
 
+![image](https://github.com/user-attachments/assets/8e534211-bf2d-4320-9491-358536d52a4b)
+This code prevents the infinite accumulation of offers that previously caused memory leaks. It first removes duplicates by checking for existing offers with the same ID, then adds the new offer at the beginning. The critical part is currentOffers.take(maxOffers), which limits the number of offers to a maximum of 20, discarding the oldest ones. The lastRefreshTime implements a TTL mechanism to avoid unnecessary reloads, reducing the creation of TypeAdapter and String objects.
+
+
+
+
 
 
 
