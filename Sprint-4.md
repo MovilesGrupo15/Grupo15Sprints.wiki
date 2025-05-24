@@ -7,7 +7,7 @@ EcoSnap addresses the critical gap in urban waste management by transforming rec
 ## **2. Business Questions to be implemented**
 | **ID** | **Implemented by** | **Implemented in** | **Type** | **Question** | **Rationale** |
 |--------|--------------------|--------------------|----------|--------------|---------------|
-| **6**  | Daniel Gomez| **Analytics Engine** | **Type 2 - Direct User Experience Improvement** | How relevant and unobtrusive do users find the advertisements from associated stores displayed within the app, and do these ads provide value to their recycling or ecologic experience | |
+| **6**  | Daniel Gomez| **Analytics Engine** | **Type 2 - Direct User Experience Improvement** | How relevant and unobtrusive do users find the advertisements from associated stores displayed within the app, and do these ads provide value to their recycling or ecologic experience | It is important to know how the users perceive the amount and size of advertisements|
 | **7**  | Juan Guillermo Gutiérrez | **Analytics Engine** | **Type 1 - App Telemetry** | What is the average response time for ML waste detection and which factors affect accuracy rates across different lighting conditions? | Understanding detection performance helps optimize the AI model and improve user satisfaction with scanning reliability. |
 | **8**  | Juan David Guevara | **Analytics Engine** | Type 2 - Direct User Experience Improvement | How does the scan history feature influence user retention and encourage repeat usage of the recycling functionality? | Tracking user engagement with historical data provides insights into gamification effectiveness and guides feature enhancement decisions. |
 | **9**  | Gabriel Dicelis | **Analytics Engine** | **Type 1 - App Telemetry** |How can we convert our aggregated recycling data into simple, actionable insights that truly resonate with users and energize local recycling initiatives? |The application should provide relevant insights through an analytics pipeline to support decision-making in recycling initiatives. |
@@ -113,9 +113,8 @@ kotlin
 Offline-first architecture caches essential recycling point data and scan history locally using SharedPreferences, enabling core functionality when network is unavailable while queuing sync operations for later connectivity restoration.
 
 ## **6. Local storage strategies**
-
+Flutter
 Camera feature
-
 To enhance the functionality and reliability of the camera feature, local storage can be used to persist both the captured images and their related metadata. When a user takes a photo, the image file can be moved to a permanent directory using Flutter’s file system utilities. Alongside this, key metadata such as the file path, capture timestamp, and user confirmation status can be saved using Hive, a lightweight NoSQL database well-suited for Flutter apps. This approach enables the app to maintain a history of scans, work offline by queuing data for later upload, and offer a smoother user experience by retaining data across sessions or interruptions.
 
 
