@@ -25,7 +25,7 @@ Right now, the capture button lives inside the main build() method of CameraView
 
 Home Page 
 
-One key optimization for improving performance in HomeView is to extract the coupon card from the ListView.builder into its own StatelessWidget. Currently, each card is built inline, which means that on any rebuild—whether caused by state changes or navigation—all the coupon cards are recreated. By separating the card into a reusable widget, Flutter can avoid unnecessary rebuilds and better manage widget identity and rendering. This not only enhances scroll performance but also results in cleaner, more maintainable code and allows for the use of const constructors, further optimizing rendering.
+One key optimization for improving performance in HomeView is to extract the coupon card from the ListView.builder into its own StatelessWidget. Currently, each card is built inline, which means that on any rebuild all the coupon cards are recreated. By separating the card into a reusable widget, Flutter can avoid unnecessary rebuilds and better manage widget identity and rendering. This not only enhances scroll performance but also results in cleaner, more maintainable code and allows for the use of const constructors, further optimizing rendering.
 
 ## **4. List of features**
 | **ID** | **Name**              | **Implemented by**          | **Type**                                                                                             | **Screenshot**                                                                                                                                           |
