@@ -14,6 +14,13 @@ EcoSnap addresses the critical gap in urban waste management by transforming rec
 | **10**  | Juan Nicolas García | **Analytics Engine** | **Type #** |  | |
 
 ## **3. Micro-optimization strategies**}
+###Kotlin
+The three implemented micro-optimization strategies for Kotlin address the main memory bottlenecks identified by the profiler. The first strategy optimizes the image capture system in CameraScanScreen.kt through smart resource management, implementing ByteArray pooling and controlling concurrent captures to avoid ImageProxy memory leaks. The second strategy improves HomeViewModel.kt by limiting the infinite accumulation of offers and adding TTL and smart refresh mechanisms to prevent uncontrolled growth of String and TypeAdapter objects. The third strategy transforms InMemoryCache.kt from a simple LRU cache into a memory-aware cache that calculates the real size of objects (Bitmaps, Strings, Collections) and avoids storing them if they exceed predefined memory limits, thus controlling the accumulation of heavy objects in the heap.
+
+
+
+
+
 
 ### Flutter 
 
