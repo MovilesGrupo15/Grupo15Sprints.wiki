@@ -59,23 +59,12 @@ Recycling Guides Loading:
 ![image](https://github.com/user-attachments/assets/3b39eccc-9003-4f6e-a067-69900d3cfeb3)
 
 
+App Performance Comparison
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Functionality | Memory (MB) | Increase
--- | -- | --
-Login | 28 | -
-Home Load | 31 | +10%
-Recycling Points | 153 | +446%
-Full Map | 700 | +2,400%
-Guides | 900 | +3,114%
-Camera | 1,105 | +3,846%
-FINAL | 1,215 | +4,240%
+![image](https://github.com/user-attachments/assets/2066b61d-8b9c-4c01-900e-2258fe7bdea0)
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/user-attachments/assets/b5221507-2ef2-460f-a51a-683fcc081e18)
+
 
 
 
