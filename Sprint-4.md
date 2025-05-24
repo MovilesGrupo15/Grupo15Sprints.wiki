@@ -43,7 +43,7 @@ One key optimization for improving performance in HomeView is to extract the cou
 
 Camera feature
 
-To enhance the functionality and reliability of the camera feature, local storage can be used to persist both the captured images and their related metadata. When a user takes a photo, the image file—initially stored temporarily—can be moved to a permanent directory using Flutter’s file system utilities. Alongside this, key metadata such as the file path, capture timestamp, and user confirmation status can be saved using Hive, a lightweight NoSQL database well-suited for Flutter apps. This approach enables the app to maintain a history of scans, work offline by queuing data for later upload, and offer a smoother user experience by retaining data across sessions or interruptions.
+To enhance the functionality and reliability of the camera feature, local storage can be used to persist both the captured images and their related metadata. When a user takes a photo, the image file can be moved to a permanent directory using Flutter’s file system utilities. Alongside this, key metadata such as the file path, capture timestamp, and user confirmation status can be saved using Hive, a lightweight NoSQL database well-suited for Flutter apps. This approach enables the app to maintain a history of scans, work offline by queuing data for later upload, and offer a smoother user experience by retaining data across sessions or interruptions.
 
 ## **7. Multithreading strategies**
 
