@@ -60,10 +60,44 @@ Recycling Guides Loading:
 
 
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Functionality Before | Memory (MB) | Increase
+-- | -- | --
+Login | 28 MB | -
+Home Load | 31 MB | +10%
+Recycling Points | 153 MB | +446%
+Full Map | 700 MB | +2,400%
+Guides | 900 MB | +3,114%
+Camera | 1,105 MB | +3,846%
+TOTAL | 1,215 MB | +4,240%
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
 
+
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Functionality After | Memory (MB) | Increase
+-- | -- | --
+Login | 23 MB | -
+Home Load | 24 MB | +4%
+Recycling Points | 90 MB | +291%
+Full Map | 500 MB | +2,074%
+Guides | 760 MB | +3,204%
+Camera | 816 MB | +3,448%
+TOTAL | 950 MB | +4,030%
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
