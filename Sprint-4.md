@@ -31,6 +31,13 @@ Recycling Guides Loading:
 
 
 
+Implemented Strategies...
+
+![image](https://github.com/user-attachments/assets/449ee53d-e46f-40d7-b005-27baa37a9a18)
+This code implements a reusable ByteArray pool to avoid allocating new arrays for every image capture. The getPooledByteArray() method reuses existing arrays from the pool, and returnToPool() returns them for future reuse. The finally block ensures the ImageProxy is always closed, preventing critical memory leaks. The pendingCaptures counter limits concurrent captures to a maximum of 3, avoiding memory overload.
+
+
+
 
 
 
