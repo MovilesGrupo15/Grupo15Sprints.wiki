@@ -1,5 +1,9 @@
 ## **1. Value proposition**
 
+EcoSnap addresses the critical gap in urban waste management by transforming recycling from a confusing guessing game into an effortless, rewarded experience. Our implemented AI-powered camera scanning feature eliminates uncertainty by instantly identifying waste types and directing users to verified recycling locations, while the comprehensive mapping system with nearby points reduces the friction of finding appropriate disposal sites. The integrated gamification through our rewards system and scan history tracking not only encourages continued engagement but also generates valuable user behavior data that validates our revenue model of context-aware advertising and brand partnerships. By combining seamless user experience with environmental impact measurement through our business intelligence analytics, EcoSnap creates a sustainable ecosystem where users, eco-friendly businesses, and the environment all benefit—making proper recycling accessible, engaging, and profitable while contributing to Bogotá's environmental goals.
+
+
+
 ## **2. Business Questions to be implemented**
 | **ID** | **Implemented by** | **Implemented in** | **Type** | **Question** | **Rationale** |
 |--------|--------------------|--------------------|----------|--------------|---------------|
