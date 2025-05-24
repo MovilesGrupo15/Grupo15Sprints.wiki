@@ -47,6 +47,20 @@ This code prevents the infinite accumulation of offers that previously caused me
 This code transforms the cache from a simple entry count tracker into a memory-aware system. calculateSize() computes the real byte size of different object types: Strings (2 bytes per character), Bitmaps (4 bytes per pixel), and Collections (with estimated content size). In put(), before adding an object, it checks whether it exceeds the memory limit (default is 8MB) and rejects objects that are too large. evictToMakeSpace() removes LRU items until enough space is available, effectively controlling total memory usage instead of just the number of entries.
 
 
+Key momnts after implementing strategies...
+
+Home Screen Loading:
+![image](https://github.com/user-attachments/assets/9a385799-f33f-4ee9-9b8d-4598eecf6cee)
+
+Recycling Points Loading:
+![image](https://github.com/user-attachments/assets/a2875590-b01f-4463-8ccc-5448046c3c9b)
+
+Recycling Guides Loading:
+![image](https://github.com/user-attachments/assets/3b39eccc-9003-4f6e-a067-69900d3cfeb3)
+
+
+
+
 
 
 
