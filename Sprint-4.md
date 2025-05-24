@@ -28,13 +28,14 @@ Home Page
 One key optimization for improving performance in HomeView is to extract the coupon card from the ListView.builder into its own StatelessWidget. Currently, each card is built inline, which means that on any rebuild—whether caused by state changes or navigation—all the coupon cards are recreated. By separating the card into a reusable widget, Flutter can avoid unnecessary rebuilds and better manage widget identity and rendering. This not only enhances scroll performance but also results in cleaner, more maintainable code and allows for the use of const constructors, further optimizing rendering.
 
 ## **4. List of features**
-| **ID** | **Name** | **Implemented by** | **Type** | **Screenshot** |
-|--------|----------|--------------------|----------|----------------|
-| **1** || **Gabriel Dicelis Ramos** | ||
-| **2** | | **Juan David Guevara** | ||
-| **3** | | **Juan Guillermo Gutiérrez** |||
-| **4** || **Nicolás García** | ||
-| **5** |  | **Daniel Gómez Rey** | ||
+| **ID** | **Name**              | **Implemented by**          | **Type**                                                                                             | **Screenshot**                                                                                                                                           |
+|--------|-----------------------|------------------------------|--------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1**  | Camera Scan (Flutter) | Gabriel Dicelis Ramos        | A: Phone Sensor in the camera, B: User Experience in waste recognition accuracy, D: Smart Feature in AI implementation, F: External Service (AI training data) | ![Camera Scan](https://github.com/user-attachments/assets/0d34d427-d357-4ef1-a67c-e68ba26a149e) |
+| **2**  | *(Pending)*           | Juan David Guevara           | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
+| **3**  | *(Pending)*           | Juan Guillermo Gutiérrez     | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
+| **4**  | *(Pending)*           | Nicolás García               | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
+| **5**  | *(Pending)*           | Daniel Gómez Rey             | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
+
 
 ## **5. Eventual connectivity strategies**
 
