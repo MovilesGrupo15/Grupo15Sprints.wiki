@@ -89,13 +89,16 @@ One key optimization for improving performance in HomeView is to extract the cou
 | **ID** | **Name**              | **Implemented by**          | **Type**                                                                                             | **Screenshot**                                                                                                                                           |
 |--------|-----------------------|------------------------------|--------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **1**  | Camera Scan (Flutter) | Gabriel Dicelis Ramos        | A: Phone Sensor in the camera, B: User Experience in waste recognition accuracy, D: Smart Feature in AI implementation, F: External Service (AI training data) | ![Camera Scan](https://github.com/user-attachments/assets/0d34d427-d357-4ef1-a67c-e68ba26a149e) |
-| **2**  | *(Pending)*           | Juan David Guevara           | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
-| **3**  | *(Pending)*           | Juan Guillermo Gutiérrez     | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
-| **4**  | *(Pending)*           | Nicolás García               | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
+| **2**  | Scan History View | Juan David Guevara | A: Phone Sensor in local storage, B: User Experience in engagement tracking, D: Smart Feature in data persistence | *(Optional)*                                                                                                                                             |
+| **3**  | User Statistics Dashboard | Juan Guillermo Gutiérrez     | A: Phone Sensor in analytics collection, B: User Experience in gamification, F: External Service in data visualization  | *(Optional)*                                                                                                                                             |
+| **4**  | Recycling Point Details | Nicolás García               | B: User Experience in information display, D: Smart Feature in location services integration  | *(Optional)*                                                                                                                                             |
 | **5**  | *(Pending)*           | Daniel Gómez Rey             | *(Pending)*                                                                                           | *(Optional)*                                                                                                                                             |
 
 
 ## **5. Eventual connectivity strategies**
+
+kotlin 
+Offline-first architecture caches essential recycling point data and scan history locally using SharedPreferences, enabling core functionality when network is unavailable while queuing sync operations for later connectivity restoration.
 
 ## **6. Local storage strategies**
 
@@ -103,9 +106,19 @@ Camera feature
 
 To enhance the functionality and reliability of the camera feature, local storage can be used to persist both the captured images and their related metadata. When a user takes a photo, the image file can be moved to a permanent directory using Flutter’s file system utilities. Alongside this, key metadata such as the file path, capture timestamp, and user confirmation status can be saved using Hive, a lightweight NoSQL database well-suited for Flutter apps. This approach enables the app to maintain a history of scans, work offline by queuing data for later upload, and offer a smoother user experience by retaining data across sessions or interruptions.
 
+
+Kotlin 
+Scan History feature uses SharedPreferences with JSON serialization to persist scan metadata including timestamps, detected types, and confidence scores, maintaining user engagement data across app sessions while implementing size limits to prevent storage bloat.
+
 ## **7. Multithreading strategies**
 
+kotlin 
+Camera scanning utilizes separate threads for image capture, ML processing, and UI updates to maintain responsive user experience, while map rendering processes recycling points in background threads with intelligent batching to prevent interface freezing.
+
 ## **8. Caching strategies**
+
+kotlin 
+Memory-aware LRU cache manages recycling point data and images with automatic size calculation and TTL expiration, optimizing performance while controlling memory usage through intelligent eviction of least-used content.
 
 ## **9. Ethics video**
 https://drive.google.com/file/d/1TGvCr6Wu21SdCHJioRd_88sY5tDHqJ3f/view?usp=sharing
